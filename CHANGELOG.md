@@ -1,5 +1,11 @@
 # grants-config-land-grants
 
+## 0.38.0
+
+### Minor Changes
+
+- 051cd6b: GSPS-713 check GRH7_26 and GRH8_26 against their base action
+
 ## 0.37.1
 
 ### Patch Changes
