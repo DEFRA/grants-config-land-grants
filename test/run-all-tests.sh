@@ -2,7 +2,7 @@
 set -e
 
 # Usage:
-#   Run all per-version config regression tests:
+#   Run the action config ingest test against a real land-grants-api:
 #     ./test/run-all-tests.sh
 #
 #   To build the seeded postgres image from a local land-grants-api checkout:
