@@ -1,5 +1,11 @@
 # grants-config-land-grants
 
+## 0.39.0
+
+### Minor Changes
+
+- 502dda5: Add GRH10: lenient grazing supplement
+
 ## 0.38.0
 
 ### Minor Changes
