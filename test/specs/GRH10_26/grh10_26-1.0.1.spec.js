@@ -3,7 +3,7 @@ import { publishConfig } from '../../setup/publish-config.js'
 import { apiClient } from '../../setup/api-client.js'
 
 const CODE = 'GRH10_26'
-const VERSION = '1.0.0'
+const VERSION = '1.0.1'
 const RATE_PENCE_PER_HA = 2800
 const PARCEL = { sheetId: 'SD6743', parcelId: '8083' }
 
