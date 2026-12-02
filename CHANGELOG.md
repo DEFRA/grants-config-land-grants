@@ -1,5 +1,11 @@
 # grants-config-land-grants
 
+## 0.39.1
+
+### Patch Changes
+
+- 2003149: Fix typo in GRH10
+
 ## 0.39.0
 
 ### Minor Changes
