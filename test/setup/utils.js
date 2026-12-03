@@ -46,9 +46,9 @@ export const isLinearAction = (config) =>
   config.applicationUnitOfMeasurement === 'm'
 
 export function parseVersion(filename) {
-  const vpart = filename.split('-')[1]
-  const [major, minor, patch] = vpart.split('.')
-  return Number(`${major}${minor}${patch}`)
+  const version = filename.split('-')[1]
+  const [major, minor, patch] = version.split('.').map(Number)
+  return major * 1_000_000 + minor * 1_000 + patch
 }
 
 export async function parseConfigFile(path) {

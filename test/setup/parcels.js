@@ -1,7 +1,7 @@
 // Curated seeded parcels used when exercising the land-grants-api. Every entry
 // exists in the pre-seeded Postgres image (defradigital/land-grants-postgres-seeded)
 // and is chosen so the action under test produces a meaningful response. The
-// values mirror the parcels the per-version specs in test/specs already use.
+// ingest test uses DEFAULT_PARCEL; the per-action entries serve the docs generator.
 
 export const DEFAULT_PARCEL = { sheetId: 'SD5649', parcelId: '9215' }
 

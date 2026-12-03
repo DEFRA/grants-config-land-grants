@@ -2,27 +2,40 @@
 
 ## Why this exists
 
-`grants-config-land-grants` ships versioned JSON files (e.g. `configurations/land-grants/actions_config/UPL1/upl1-3.1.0.json`) that drive grant calculations in `land-grants-api`. Each version is immutable once shipped: an application signed against `upl1-3.1.0.json` today must keep validating correctly for its full lifespan, even after `4.0.0` and beyond exist alongside.
+`grants-config-land-grants` ships versioned JSON files (for example `configurations/land-grants/actions_config/UPL1/upl1-3.3.0.json`) that drive grant calculations in `land-grants-api`. Each version is immutable once shipped, because an application validated against one version must keep validating against it for its full lifespan.
 
-The tests in this directory check that the latest version of each action's config is ingested by a real `land-grants-api` instance and served back by its endpoints. They do not test rule behaviour, which belongs in `land-grants-api`.
+The tests here check the config, not `land-grants-api`. Rule behaviour, payment calculation and the choice between versions are tested in `land-grants-api` itself.
 
-## What "a test" means here
+## Two suites
 
-One spec file per action, for its latest version, in `test/specs/<CODE>/<code>-<version>.spec.js`. A spec:
+`npm run test:unit` runs `test/config/` against the files on disk, with no services. It is fast and runs in the pre-commit hook.
 
-1. Publishes its single config file to the API through the same S3 + SQS path the production grants-config broker uses.
-2. Waits until the API has ingested it (polls Postgres for the `actions_config` row).
-3. Calls the relevant REST endpoint(s) and asserts that the API reports that version.
+| Spec                                          | Checks                                                                                   |
+| --------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| `actionConfigSchema.spec.js`                  | Every action config file matches the shared schema in `@defra/land-grants-rules-schemas` |
+| `paymentRates.spec.js`                        | `payment` and `paymentMethod.config` agree within each config                            |
+| `latestVersion.spec.js`                       | Versions are ordered by semantic version when picking the latest config                  |
+| per-rule specs (`minMaxParcelSize` and so on) | Each rule's configured values make sense, for every action that uses the rule            |
 
-Before any spec runs, `npm run test:configs` publishes `actions/actions_eligibility.csv` once and waits until every code in it has an `actions` row. Only that file creates `actions` rows, and a config can only update a row that already exists.
+`npm run test:smoke` runs `test/specs/` against a real `land-grants-api` in Docker Compose. It holds one test, `actionConfigIngest.spec.js`, which runs once for the latest version of every action config. For each one it:
 
-Specs are intentionally narrow: each one pushes only its own version and checks it was ingested. Don't add assertions on rule outcomes, caveats or the absence of a rule. When a new config version ships, the existing spec is renamed and updated to it, and older versions are left without a spec.
+1. publishes the config through the same S3 and SQS path the grants-config broker uses, and waits for the `actions_config` row
+2. calls `/api/v2/application/validate` for that action on the default parcel (`SD5649-9215`)
+3. checks the response is a 200 with the action at the published version and one rule result per rule in the config
+
+The parcel does not need to suit the action. `land-grants-api` runs every rule even when earlier ones fail, so one parcel is enough to show that every rule in the config can run.
+
+## Adding or changing an action config
+
+Add the JSON file at `configurations/land-grants/actions_config/<CODE>/<code>-<semver>.json` and write a changeset with `npm run version`. No test changes are needed: the ingest test and the other specs find new actions and versions themselves.
+
+Don't add tests for rule outcomes, caveats or payment amounts here. They belong in `land-grants-api` or `land-grants-api-tests`.
 
 ## How config reaches the API
 
-`land-grants-api` does not accept config over REST. In production a grants-config broker uploads action JSONs to S3 and emits SNS/SQS notifications; the API consumes those notifications and ingests the files.
+`land-grants-api` does not accept config over REST. In production the grants-config broker uploads action JSONs to S3 and sends SNS/SQS notifications, which the API consumes before ingesting the files.
 
-Locally we replicate that path against `floci` (LocalStack-equivalent) which is already wired into `land-grants-api/compose.yml`:
+The tests replicate that path against `floci`, a LocalStack equivalent already wired into `land-grants-api/compose.yml`:
 
 ```
 test → PutObject configs-bucket/land-grants/test/actions_config/<CODE>/<file>.json
@@ -34,24 +47,24 @@ API (grants-config-update.handler.js)
        → inserts into actions_config (code, version, jsonb config, ...)
 ```
 
-The handler accepts both SNS-wrapped and raw envelopes; tests use the raw form.
+Before the ingest test runs, `npm run test:configs` publishes `actions/actions_eligibility.csv` and waits until every code in it has an `actions` row. Only that file creates `actions` rows, and a config can only update a row that already exists.
 
 ## Service topology
 
-The Docker compose stack used for tests is `land-grants-api/compose.yml` (referenced via git remote) plus `test/compose.localoverride.yml`:
+The stack is `land-grants-api/compose.yml`, fetched from the `main` branch on GitHub, plus `test/compose.localoverride.yml`:
 
-| Service                        | Source                                                             | Notes                                                                                                          |
-| ------------------------------ | ------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------- |
-| `land-grants-backend-postgres` | local override → `defradigital/land-grants-postgres-seeded:latest` | Published seeded image — pre-seeded land data (parcels, covers, SSSI etc); pulled from Docker Hub on first run |
-| `land-grants-backend`          | upstream                                                           | API on `localhost:3001`; receives `LAND_GRANTS_AUTH_TOKEN` / `LAND_GRANTS_ENCRYPTION_KEY` from the override    |
-| `floci`                        | upstream                                                           | LocalStack-equivalent on `localhost:4566`                                                                      |
-| `floci-init`                   | upstream                                                           | Creates `configs-bucket`, SQS queue `grants_config_broker_update`, SNS topic                                   |
+| Service                        | Source                                                             | Notes                                                                                                     |
+| ------------------------------ | ------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------- |
+| `land-grants-backend-postgres` | local override → `defradigital/land-grants-postgres-seeded:latest` | Pre-seeded land data (parcels, covers, SSSI and so on), so no migration or land-data ingest runs in CI    |
+| `land-grants-backend`          | upstream, built from source                                        | API on `localhost:3001`; gets `LAND_GRANTS_AUTH_TOKEN` and `LAND_GRANTS_ENCRYPTION_KEY` from the override |
+| `floci`                        | upstream                                                           | LocalStack equivalent on `localhost:4566`                                                                 |
+| `floci-init`                   | upstream                                                           | Creates `configs-bucket`, the `grants_config_broker_update` queue and an SNS topic                        |
 
-The seeded image avoids the long migration + land-data ingest step on every CI run. The API's own migration profile is not used here — the seeded image already has schema applied. Docker pulls `defradigital/land-grants-postgres-seeded:latest` from Docker Hub on first use and caches it locally.
+Because the API is built from `land-grants-api` `main`, a config is tested against the latest API code, not the release deployed in any environment.
 
 ## Authentication
 
-The API requires every non-`/health` request to carry an encrypted bearer token. `test/setup/api-client.js` encrypts the shared test token with AES-256-GCM using the same recipe as `land-grants-api/src/features/common/plugins/auth.js`:
+Every request except `/health` needs an encrypted bearer token. `test/setup/api-client.js` encrypts the shared test token with AES-256-GCM using the same recipe as `land-grants-api/src/features/common/plugins/auth.js`:
 
 ```
 ciphertext = AES-256-GCM(key = scrypt(ENCRYPTION_KEY, "salt", 32), iv = random(12), plaintext = AUTH_TOKEN)
@@ -59,86 +72,77 @@ triple     = base64(iv) + ":" + base64(authTag) + ":" + base64(ciphertext)
 Authorization: Bearer base64(triple)
 ```
 
-The token and key live in `test/setup/env.js` and are mirrored in `compose.localoverride.yml` — change one, change the other.
+The token and key live in `test/setup/env.js` and are mirrored in `compose.localoverride.yml`, so a change to one needs the same change to the other.
 
 ## Layout
 
 ```
 test/
-├── compose.localoverride.yml        # swap Postgres for seeded image; inject auth env
-├── docker-compose-smoke-test.sh     # build + up + health-wait + hook + down
-├── run-all-tests.sh                 # entry point: sets hook to `npm run test:configs`
-├── vitest.config.js                 # serial runner (singleFork), 60s timeout, no fetch-mock setup
+├── compose.localoverride.yml          # swap Postgres for the seeded image; inject auth env
+├── docker-compose-smoke-test.sh       # build, up, wait for health, run hook, down
+├── run-all-tests.sh                   # entry point: sets the hook to `npm run test:configs`
+├── vitest.config.js                   # serial runner (singleFork), 60s timeout, no fetch-mock setup
+├── config/                            # test:unit, no services
+│   └── *.spec.js
 ├── setup/
-│   ├── env.js                       # shared constants (URLs, creds, bucket, queue)
-│   ├── api-client.js                # supertest wrapper + AES-GCM bearer
+│   ├── env.js                         # shared constants (URLs, credentials, bucket, queue)
+│   ├── api-client.js                  # supertest wrapper and AES-GCM bearer
+│   ├── parcels.js                     # DEFAULT_PARCEL, plus curated parcels used by the docs generator
 │   ├── publish-actions-eligibility.js # run by test:configs before the specs
-│   ├── publish-config.js            # S3 PutObject + SQS SendMessage + wait
-│   └── wait-for.js                  # poll actions_config or actions rows
-└── specs/
-    └── CLIG3/
-        └── clig3-1.0.0.spec.js
+│   ├── publish-config.js              # S3 PutObject, SQS SendMessage, wait
+│   ├── utils.js                       # finds config files and the latest version of each action
+│   └── wait-for.js                    # polls for actions_config or actions rows
+└── specs/                             # test:smoke, against the stack
+    └── actionConfigIngest.spec.js
 ```
 
-The integration suite has its own `test/vitest.config.js` so it does not inherit the root `vitest.config.js`'s `.vite/setup-files.js`, which monkey-patches `global.fetch` via `vitest-fetch-mock` and would break the AWS SDK clients.
+The suites use `test/vitest.config.js` rather than the root `vitest.config.js`, whose `.vite/setup-files.js` replaces `global.fetch` with `vitest-fetch-mock` and would break the AWS SDK clients.
 
 ## Running the tests
 
-### Full end-to-end
+Config checks, no services:
 
-Brings up the stack, runs every spec, tears down:
+```bash
+npm run test:unit
+```
+
+Ingest test, bringing the stack up and tearing it down afterwards:
 
 ```bash
 npm run test:smoke
 ```
 
-By default the stack uses `land-grants-api/compose.yml` via git remote and pulls `defradigital/land-grants-postgres-seeded:latest` from Docker Hub. If you're iterating on the API alongside the tests, point at a local checkout with `LAND_GRANTS_API_DIR=/path/to/land-grants-api npm run test:smoke` to use that repo's `compose.yml` instead.
+To test against a local `land-grants-api` checkout instead of `main`, run `LAND_GRANTS_API_DIR=/path/to/land-grants-api npm run test:smoke`.
 
-### Vitest only (compose already up)
+`test:smoke` always tears the stack down at the end. To keep it up for poking at, start it yourself from the repo root:
 
-If the stack is running (from a previous `test:smoke` run that you halted before teardown, or from `docker compose up` manually):
+```bash
+export COMPOSE_EXPERIMENTAL_GIT_REMOTE=true
+docker compose -f 'https://github.com/DEFRA/land-grants-api.git#main:compose.yml' -f test/compose.localoverride.yml pull
+docker compose -f 'https://github.com/DEFRA/land-grants-api.git#main:compose.yml' -f test/compose.localoverride.yml up -d
+```
+
+Then run the ingest test, or one action from it, against the running stack:
 
 ```bash
 npm run test:configs
+npx vitest run --config test/vitest.config.js test/specs -t "CLIG3_26@"
 ```
 
-### A single spec
+The second command assumes `actions_eligibility.csv` has already been published, either by a previous `test:configs` run or by `node test/setup/publish-actions-eligibility.js`.
 
-```bash
-npx vitest run --config test/vitest.config.js test/specs/CLIG3/clig3-1.0.0.spec.js
-```
-
-### Pre-pull the seeded Postgres image
-
-The image is multi-hundred-megabyte; pull it once if you want the first `test:smoke` run to be quick:
-
-```bash
-docker pull defradigital/land-grants-postgres-seeded:latest
-```
-
-## Updating the spec for a new config version
-
-1. Drop the new JSON into `configurations/land-grants/actions_config/<CODE>/<code>-<semver>.json`.
-2. Rename the action's existing spec to the new version, e.g. `git mv test/specs/CLIG3/clig3-1.2.0.spec.js test/specs/CLIG3/clig3-1.3.0.spec.js`. For a new action, copy any sibling spec and update `CODE`.
-3. Update `VERSION`, and the expected rate if it changed. Give each `application/validate` call an `applicationId` that names the action and version, because the API pins an application to the config versions used in its first validation run.
-4. Run `npm run test:configs` to confirm it passes.
-
-Don't add an `it(...)` block for a new rule or a changed rule outcome, even when the new version changes behaviour. Rule behaviour is tested in `land-grants-api`, and this suite only proves the config is ingested.
+Take the stack down with the same `docker compose -f ... -f ...` pair and `down -v`.
 
 ## Debugging a failure
 
-When a spec fails:
+1. **Timed out waiting for actions rows**: the API never applied `actions_eligibility.csv`, so no action was tested. Check `docker compose logs land-grants-backend` for ingest errors, and that the `land-grants-api` under test reads that file name.
+2. **Timed out waiting for actions_config row**: the API never ingested that config. Check `docker compose logs land-grants-backend` for ingest errors and `docker compose logs floci-init` to confirm the bucket and queue exist.
+3. **`401 Unauthorized`**: the token or key in `test/setup/env.js` no longer matches `test/compose.localoverride.yml`.
+4. **Wrong version or rule count**: the failure shows status, version and rule count side by side. A missing version usually means the action was not in the response at all; a short rule count means a rule did not run.
+5. **Inspect ingested rows**: `psql -h localhost -U land_grants_api -d land_grants_api -c "SELECT code, major_version, minor_version, patch_version FROM actions_config;"` (password `land_grants_api`).
 
-1. **Timed out waiting for actions rows**: the API never applied `actions_eligibility.csv`, so no spec ran. Check `docker compose logs land-grants-backend` for ingest errors, and that the `land-grants-api` under test reads that file name.
-2. **`publishConfig` timed out** — the API never ingested the config. Check `docker compose logs land-grants-backend` for ingest errors and `docker compose logs floci-init` to confirm the bucket/queue exist.
-3. **`401 Unauthorized`** — the token/key in `test/setup/env.js` no longer matches `test/compose.localoverride.yml`. Realign them.
-4. **Unexpected response shape** — the API contract may have changed. While the stack is up, hit the endpoint with `curl` and the encrypted bearer to inspect the full response.
-5. **Inspect ingested rows** — `psql -h localhost -U land_grants_api -d land_grants_api -c "SELECT code, major_version, minor_version, patch_version FROM actions_config;"` (password `land_grants_api`).
+A stale seeded Postgres image can cause failures that have nothing to do with the config. Pull it again before trusting a red run.
 
 ## CI
 
-`.github/workflows/check-pull-request.yml` runs `./test/run-all-tests.sh` on every PR that touches `configurations/**`, `test/**`, or the package files. It also enforces the existing changeset rule.
-
-## Known gaps / follow-ups
-
-- **Git-remote compose** falls back to `LAND_GRANTS_API_DIR` until `land-grants-api/compose.yml` is reliably consumable via `https://github.com/...#main:compose.yml`.
+`.github/workflows/check-pull-request.yml` runs `test:unit` and `test:smoke` on every pull request to `main`. A separate check requires a changeset when a pull request changes `configurations/`, and rejects one when it does not.

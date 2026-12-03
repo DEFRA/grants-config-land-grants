@@ -110,7 +110,7 @@ echo "Service Status:"
 docker compose -f ${BASE_COMPOSE} ps
 
 if [ -n "${ACCEPTANCE_TESTS_HOOK:-}" ]; then
-  echo "Running per-version config tests..."
+  echo "Running ${ACCEPTANCE_TESTS_HOOK}..."
   eval "${ACCEPTANCE_TESTS_HOOK}" || dump_logs
 fi
 
