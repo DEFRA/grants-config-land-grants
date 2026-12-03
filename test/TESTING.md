@@ -13,8 +13,6 @@ The tests here check the config, not `land-grants-api`. Rule behaviour, payment 
 | Spec                                          | Checks                                                                                   |
 | --------------------------------------------- | ---------------------------------------------------------------------------------------- |
 | `actionConfigSchema.spec.js`                  | Every action config file matches the shared schema in `@defra/land-grants-rules-schemas` |
-| `expectedRates.spec.js`                       | The latest config of every action pays the rate recorded in `expectedRates.js`           |
-| `replacedActions.spec.js`                     | Every action with a `_26` replacement has `display` set to false in its latest config    |
 | `paymentRates.spec.js`                        | `payment` and `paymentMethod.config` agree within each config                            |
 | `latestVersion.spec.js`                       | Versions are ordered by semantic version when picking the latest config                  |
 | per-rule specs (`minMaxParcelSize` and so on) | Each rule's configured values make sense, for every action that uses the rule            |
@@ -29,11 +27,7 @@ The parcel does not need to suit the action. `land-grants-api` runs every rule e
 
 ## Adding or changing an action config
 
-1. Add the JSON file at `configurations/land-grants/actions_config/<CODE>/<code>-<semver>.json` and write a changeset with `npm run version`.
-2. For a new action, or a changed rate, add or update its row in `test/config/expectedRates.js`. Type the rate from the action's GOV.UK page (its `guidanceUrl`), never from the config or from a failing test's output, otherwise the check proves nothing. Rates are in pounds per unit, so a GOV.UK rate of £27 per 100 metres is `0.27`.
-3. If the action replaces a legacy one (`<CODE>_26`), give the legacy action a new version with `display` set to false.
-
-Nothing else. The ingest test and the other specs find new actions and versions themselves.
+Add the JSON file at `configurations/land-grants/actions_config/<CODE>/<code>-<semver>.json` and write a changeset with `npm run version`. No test changes are needed: the ingest test and the other specs find new actions and versions themselves.
 
 Don't add tests for rule outcomes, caveats or payment amounts here. They belong in `land-grants-api` or `land-grants-api-tests`.
 
@@ -89,7 +83,6 @@ test/
 ├── run-all-tests.sh                   # entry point: sets the hook to `npm run test:configs`
 ├── vitest.config.js                   # serial runner (singleFork), 60s timeout, no fetch-mock setup
 ├── config/                            # test:unit, no services
-│   ├── expectedRates.js               # expected rate per action, typed from GOV.UK
 │   └── *.spec.js
 ├── setup/
 │   ├── env.js                         # shared constants (URLs, credentials, bucket, queue)
