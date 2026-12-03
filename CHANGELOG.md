@@ -1,5 +1,11 @@
 # grants-config-land-grants
 
+## 0.39.2
+
+### Patch Changes
+
+- b8a7704: GSPS-713 reword the GRH7_26 and GRH8_26 base action rule description
+
 ## 0.39.1
 
 ### Patch Changes
