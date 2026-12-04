@@ -34,10 +34,21 @@
       "config": {
         "caveatCode": "ne-consent-required",
         "caveatDescription": "A consent is required from Natural England",
-        "layerName": "less_favoured_areas",
+        "layerName": "severely_disadvantaged_area",
         "toleranceMeters": 0
       },
       "description": "Does the parcel boundary intersect a severely disadvantaged area?",
+      "name": "less_favoured_areas-consent-required",
+      "type": "boundary-intersection-consent-required"
+    },
+    {
+      "config": {
+        "caveatCode": "ne-consent-required",
+        "caveatDescription": "A consent is required from Natural England",
+        "layerName": "moorland",
+        "toleranceMeters": 0
+      },
+      "description": "Does the parcel boundary intersect moorland?",
       "name": "less_favoured_areas-consent-required",
       "type": "boundary-intersection-consent-required"
     },
