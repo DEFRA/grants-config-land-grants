@@ -20,13 +20,7 @@ workflows:
         - 'changesets/action@v2.1.2'
         - 'defra/cdp-build-action@main'
         - 'sonarsource/sonarqube-scan-action@v8.5.0'
-    '.github/workflows/publish.yml':
-        - 'actions/checkout@v7.0.1'
-        - 'actions/github-script@v9.0.0'
-        - 'actions/setup-node@v7.1.0'
-        - 'changesets/action@v2.1.2'
-        - 'defra/cdp-build-action@main'
-        - 'sonarsource/sonarqube-scan-action@v8.5.0'
+    '.github/workflows/publish.yml': []
 dependencies:
     'actions/checkout@v7.0.1':
         ref: 'v7.0.1'
