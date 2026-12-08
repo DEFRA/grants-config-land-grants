@@ -1,5 +1,11 @@
 # grants-config-land-grants
 
+## 0.40.0
+
+### Minor Changes
+
+- b33ebfb: add WBD2, WBD2_26 and update GRH12
+
 ## 0.39.2
 
 ### Patch Changes
