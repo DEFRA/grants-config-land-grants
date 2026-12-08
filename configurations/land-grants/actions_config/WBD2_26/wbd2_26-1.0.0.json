@@ -1,0 +1,58 @@
+{
+  "applicationUnitOfMeasurement": "m",
+  "code": "WBD2_26",
+  "description": "Manage ditches",
+  "display": true,
+  "displayOrder": 0,
+  "durationYears": 3,
+  "enabled": true,
+  "groupId": null,
+  "guidanceUrl": "https://www.gov.uk/find-funding-for-land-or-farms/wbd2-manage-ditches",
+  "payment": {
+    "ratePerUnitGbp": 0.04
+  },
+  "paymentMethod": {
+    "config": {
+      "ratePerUnitGbp": 0.04
+    },
+    "name": "default-calculation",
+    "version": "1.0.0"
+  },
+  "rules": [
+    {
+      "config": {
+        "caveatCode": "ne-consent-required",
+        "caveatDescription": "A consent is required from Natural England",
+        "layerName": "sssi",
+        "toleranceMeters": 0
+      },
+      "description": "Does the parcel boundary intersect a site of special scientific interest?",
+      "name": "sssi-consent-required",
+      "type": "boundary-intersection-consent-required"
+    },
+    {
+      "config": {
+        "layerName": "severely_disadvantaged_area",
+        "toleranceMeters": 0
+      },
+      "description": "Does the parcel boundary intersect a severely disadvantaged area?",
+      "name": "severely_disadvantaged_area-boundary-intersection",
+      "type": "boundary-intersection-with-data-layer"
+    },
+    {
+      "config": {
+        "layerName": "moorland",
+        "toleranceMeters": 0
+      },
+      "description": "Does the parcel boundary intersect moorland?",
+      "name": "moorland-boundary-intersection",
+      "type": "boundary-intersection-with-data-layer"
+    },
+    {
+      "description": "Is the applied for length no more than the available length?",
+      "name": "applied-for-total-or-partial-available-length"
+    }
+  ],
+  "semanticVersion": "1.0.0",
+  "startDate": "2026-10-18"
+}
