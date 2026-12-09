@@ -1,5 +1,11 @@
 # grants-config-land-grants
 
+## 0.41.0
+
+### Minor Changes
+
+- dc0a90c: force deploy
+
 ## 0.40.0
 
 ### Minor Changes
