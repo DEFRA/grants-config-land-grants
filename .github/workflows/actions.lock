@@ -5,14 +5,11 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/check-pull-request.yml':
         - 'actions/checkout@v7.0.1'
-        - 'actions/setup-node@v7.1.0'
-        - 'sonarsource/sonarqube-scan-action@v8.5.0'
     '.github/workflows/generate-docs.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/github-script@v9.0.0'
         - 'actions/setup-node@v7.1.0'
-    '.github/workflows/pr-changeset-check.yml':
-        - 'actions/checkout@v7.0.1'
+    '.github/workflows/pr-changeset-check.yml': []
     '.github/workflows/publish-hotfix.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/github-script@v9.0.0'
