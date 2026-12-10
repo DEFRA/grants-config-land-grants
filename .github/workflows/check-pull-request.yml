@@ -2,62 +2,24 @@ name: Check Pull Request
 
 on:
   pull_request:
-    branches:
-      - main
-      - minimal
-    types:
-      - opened
-      - reopened
-      - synchronize
-      - ready_for_review
+    branches: [main, minimal]
+    types: [opened, reopened, synchronize, ready_for_review]
 
 permissions:
-  contents: read
+  id-token: write
 
 jobs:
-  pr-validator:
-    name: Run Pull Request Checks
-    runs-on: ubuntu-latest
-    steps:
-      - name: Checkout code
-        uses: actions/checkout@v7.0.1
-        with:
-          fetch-depth: 0
-
-      - name: Test code and Create Test Coverage Reports
-        uses: actions/setup-node@v7.1.0
-        with:
-          node-version-file: .nvmrc
-          cache: npm
-
-      - name: Security audit
-        # TODO: remove continue-on-error once patched cross-spawn (>=6.0.7 || >=7.1.0)
-        # https://github.com/DEFRA/grants-config-land-grants/actions/runs/46875939345/job/143441999019?pr=277
-        continue-on-error: true
-        run: npm run security-audit
-
-      - run: |
-          npm ci
-          npm run format:check
-          npm run lint
-          npm run test:unit
-          npm test
-
-      - name: Test Docker Image Build
-        run: |
-          set +e
-          docker build --no-cache --tag cdp-node-backend-template .
-          exit $?
-
-      - name: Run smoke tests
-        run: CI=true npm run test:smoke
-
-      - name: SonarCloud Scan
-        if: github.actor != 'dependabot[bot]'
-        uses: SonarSource/sonarqube-scan-action@v8.5.0
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+  pr-check:
+    name: PR Check
+    uses: DEFRA/grants-config-bootstrap/.github/workflows/check-pull-request.yml@df97e96ea6c1f8a31836884a16faf5064cdf1b64
+    with:
+      journey_test_command: 'CI=true npm run test:smoke'
+      unit_test_command: |
+        npm run test:unit
+        npm test
+      # TODO: remove continue-on-error once patched cross-spawn (>=6.0.7 || >=7.1.0)
+      # https://github.com/DEFRA/grants-config-land-grants/actions/runs/46875939345/job/143441999019?pr=277
+      audit_continue_on_error: true
 
   # Fails when .github/workflows/actions.lock is out of step with the
   # workflows, or a locked commit no longer verifies upstream
