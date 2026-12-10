@@ -1,5 +1,11 @@
 # grants-config-land-grants
 
+## 0.42.0
+
+### Minor Changes
+
+- 470eb9c: update WBD2 caveat
+
 ## 0.41.0
 
 ### Minor Changes
