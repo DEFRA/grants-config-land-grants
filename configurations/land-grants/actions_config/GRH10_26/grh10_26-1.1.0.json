@@ -1,0 +1,41 @@
+{
+  "applicationUnitOfMeasurement": "ha",
+  "availability": {
+    "type": "total"
+  },
+  "code": "GRH10_26",
+  "description": "Lenient grazing supplement",
+  "display": true,
+  "displayOrder": 0,
+  "durationYears": 3,
+  "enabled": true,
+  "groupId": null,
+  "guidanceUrl": "https://www.gov.uk/find-funding-for-land-or-farms/grh10-lenient-grazing-supplement",
+  "payment": {
+    "ratePerUnitGbp": 28
+  },
+  "paymentMethod": {
+    "config": {
+      "ratePerUnitGbp": 28
+    },
+    "name": "default-calculation",
+    "version": "1.0.0"
+  },
+  "rules": [
+    {
+      "description": "Has the total available area been applied for?",
+      "name": "applied-for-total-available-area"
+    },
+    {
+      "description": "Has the supplement been applied for alongside its base action?",
+      "name": "supplement-has-base-action"
+    },
+    {
+      "description": "Has the supplement been applied to the exact same area as its base action?",
+      "name": "supplement-fills-base-action-area"
+    }
+  ],
+  "semanticVersion": "1.1.0",
+  "startDate": "2026-10-18",
+  "isSupplementalOnly": true
+}
