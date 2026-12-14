@@ -1,5 +1,11 @@
 # grants-config-land-grants
 
+## 0.43.0
+
+### Minor Changes
+
+- a2931ea: Add fill-total-base-action-area rule to GRH10
+
 ## 0.42.0
 
 ### Minor Changes
