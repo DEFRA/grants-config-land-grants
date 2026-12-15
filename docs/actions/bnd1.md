@@ -8,21 +8,21 @@ Configured in `configurations/land-grants/actions_config/BND1/`. 1 version(s) do
 
 ### Configuration
 
-| Field                   | Value                    |
-| ----------------------- | ------------------------ |
-| Code                    | BND1                     |
-| Description             | Maintain dry stone walls |
-| Semantic version        | 1.0.0                    |
-| Enabled                 | Yes                      |
-| Displayed to applicants | No                       |
-| Unit of measurement     | m                        |
-| Duration (years)        | 3                        |
-| Start date              | 2026-10-18               |
-| Display order           | 0                        |
-| Group ID                | —                        |
-| Availability            | partial                  |
-| Payment                 | £0.27 per m              |
-| Payment method          | default-calculation      |
+| Field               | Value                    |
+| ------------------- | ------------------------ |
+| Code                | BND1                     |
+| Description         | Maintain dry stone walls |
+| Semantic version    | 1.0.0                    |
+| Enabled             | Yes                      |
+| Listed for parcels  | No                       |
+| Unit of measurement | m                        |
+| Duration (years)    | 3                        |
+| Start date          | 2026-10-18               |
+| Display order       | 0                        |
+| Group ID            | —                        |
+| Availability        | partial                  |
+| Payment             | £0.27 per m              |
+| Payment method      | default-calculation      |
 
 See the [configuration reference](./configuration-reference.md) for what each field means.
 

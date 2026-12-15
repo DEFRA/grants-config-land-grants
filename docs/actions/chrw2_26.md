@@ -8,21 +8,21 @@ Configured in `configurations/land-grants/actions_config/CHRW2_26/`. 1 version(s
 
 ### Configuration
 
-| Field                   | Value               |
-| ----------------------- | ------------------- |
-| Code                    | CHRW2_26            |
-| Description             | Manage hedgerows    |
-| Semantic version        | 1.0.0               |
-| Enabled                 | Yes                 |
-| Displayed to applicants | Yes                 |
-| Unit of measurement     | m                   |
-| Duration (years)        | 3                   |
-| Start date              | 2026-10-18          |
-| Display order           | 0                   |
-| Group ID                | —                   |
-| Availability            | partial             |
-| Payment                 | £0.13 per m         |
-| Payment method          | default-calculation |
+| Field               | Value               |
+| ------------------- | ------------------- |
+| Code                | CHRW2_26            |
+| Description         | Manage hedgerows    |
+| Semantic version    | 1.0.0               |
+| Enabled             | Yes                 |
+| Listed for parcels  | Yes                 |
+| Unit of measurement | m                   |
+| Duration (years)    | 3                   |
+| Start date          | 2026-10-18          |
+| Display order       | 0                   |
+| Group ID            | —                   |
+| Availability        | partial             |
+| Payment             | £0.13 per m         |
+| Payment method      | default-calculation |
 
 See the [configuration reference](./configuration-reference.md) for what each field means.
 

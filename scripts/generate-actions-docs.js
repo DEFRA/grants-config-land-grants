@@ -95,7 +95,7 @@ function renderConfigTable(config) {
     ['Description', config.description],
     ['Semantic version', config.semanticVersion],
     ['Enabled', yesNo(config.enabled)],
-    ['Displayed to applicants', yesNo(config.display)],
+    ['Listed for parcels', yesNo(config.display)],
     ['Unit of measurement', config.applicationUnitOfMeasurement],
     ['Duration (years)', config.durationYears],
     ['Start date', config.startDate],
@@ -371,14 +371,34 @@ fields are permitted (\`allowUnknown\`).
 | \`startDate\` | ISO date | When the action becomes available. |
 | \`displayOrder\` | number | Sort order in the UI. |
 | \`groupId\` | integer \\| null | Action grouping. |
-| \`enabled\` | boolean | Whether the API serves the action. |
-| \`display\` | boolean | Whether applicants see it. |
+| \`enabled\` | boolean (required) | Whether the action is switched on (see [the flags](#the-enabled-and-display-flags)). |
+| \`display\` | boolean (required) | Whether an enabled action is listed for parcels (see [the flags](#the-enabled-and-display-flags)). |
 | \`guidanceUrl\` | URI | Link to the GOV.UK guidance. |
 | \`availability\` | \`{ type: 'total' \\| 'partial' }\` \\| null | Whether the whole parcel or a subset can be applied for. |
 | \`payment\` | object \\| null | Legacy flat-rate field (\`ratePerUnitGbp\`). |
 | \`paymentMethod\` | object | Calculation strategy, e.g. \`default-calculation\` or \`wmp-calculation\` (with \`tiers\`). |
 | \`landCoverClassCodes\` | string[] | Land cover classes the action applies to. |
 | \`rules\` | object[] | Eligibility rules — see below. |
+
+## The \`enabled\` and \`display\` flags
+
+The \`enabled\` flag is the on/off switch for an action.
+
+Configurations cannot be deleted or changed once published, so to switch an
+action off, publish a new version with \`enabled\` set to false.
+
+The \`display\` flag decides whether an enabled action is listed among the
+actions an applicant can choose for a parcel.
+
+Set \`display\` to false for an action that must stay switched on for another
+purpose without appearing in that list (such as the Woodland Management Plan
+action \`PA3\`).
+
+| \`enabled\` | \`display\` | Intended for |
+| --- | --- | --- |
+| true | true | An action applicants can choose for a parcel. |
+| true | false | An action that must not be listed for parcels, either because it is needed for another purpose (such as \`PA3\`) or because it is being withdrawn ahead of being switched off. |
+| false | either | An action that is switched off, since \`display\` only matters when \`enabled\` is true. |
 
 ## Rules
 

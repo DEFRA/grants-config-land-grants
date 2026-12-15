@@ -8,21 +8,21 @@ Configured in `configurations/land-grants/actions_config/CNUM2_26/`. 1 version(s
 
 ### Configuration
 
-| Field                   | Value                         |
-| ----------------------- | ----------------------------- |
-| Code                    | CNUM2_26                      |
-| Description             | Legumes on improved grassland |
-| Semantic version        | 1.0.0                         |
-| Enabled                 | Yes                           |
-| Displayed to applicants | Yes                           |
-| Unit of measurement     | ha                            |
-| Duration (years)        | 3                             |
-| Start date              | 2026-10-18                    |
-| Display order           | 0                             |
-| Group ID                | —                             |
-| Availability            | partial                       |
-| Payment                 | £102 per ha                   |
-| Payment method          | default-calculation           |
+| Field               | Value                         |
+| ------------------- | ----------------------------- |
+| Code                | CNUM2_26                      |
+| Description         | Legumes on improved grassland |
+| Semantic version    | 1.0.0                         |
+| Enabled             | Yes                           |
+| Listed for parcels  | Yes                           |
+| Unit of measurement | ha                            |
+| Duration (years)    | 3                             |
+| Start date          | 2026-10-18                    |
+| Display order       | 0                             |
+| Group ID            | —                             |
+| Availability        | partial                       |
+| Payment             | £102 per ha                   |
+| Payment method      | default-calculation           |
 
 See the [configuration reference](./configuration-reference.md) for what each field means.
 

@@ -8,21 +8,21 @@ Configured in `configurations/land-grants/actions_config/CSAM3/`. 5 version(s) d
 
 ### Configuration
 
-| Field                   | Value               |
-| ----------------------- | ------------------- |
-| Code                    | CSAM3               |
-| Description             | Herbal leys         |
-| Semantic version        | 1.4.0               |
-| Enabled                 | Yes                 |
-| Displayed to applicants | No                  |
-| Unit of measurement     | ha                  |
-| Duration (years)        | 3                   |
-| Start date              | 2025-01-01          |
-| Display order           | 0                   |
-| Group ID                | —                   |
-| Availability            | partial             |
-| Payment                 | £224 per ha         |
-| Payment method          | default-calculation |
+| Field               | Value               |
+| ------------------- | ------------------- |
+| Code                | CSAM3               |
+| Description         | Herbal leys         |
+| Semantic version    | 1.4.0               |
+| Enabled             | Yes                 |
+| Listed for parcels  | No                  |
+| Unit of measurement | ha                  |
+| Duration (years)    | 3                   |
+| Start date          | 2025-01-01          |
+| Display order       | 0                   |
+| Group ID            | —                   |
+| Availability        | partial             |
+| Payment             | £224 per ha         |
+| Payment method      | default-calculation |
 
 See the [configuration reference](./configuration-reference.md) for what each field means.
 
@@ -158,21 +158,21 @@ Overall result: **passed**.
 
 ### Configuration
 
-| Field                   | Value               |
-| ----------------------- | ------------------- |
-| Code                    | CSAM3               |
-| Description             | Herbal leys         |
-| Semantic version        | 1.3.0               |
-| Enabled                 | Yes                 |
-| Displayed to applicants | Yes                 |
-| Unit of measurement     | ha                  |
-| Duration (years)        | 3                   |
-| Start date              | 2025-01-01          |
-| Display order           | 0                   |
-| Group ID                | —                   |
-| Availability            | partial             |
-| Payment                 | £224 per ha         |
-| Payment method          | default-calculation |
+| Field               | Value               |
+| ------------------- | ------------------- |
+| Code                | CSAM3               |
+| Description         | Herbal leys         |
+| Semantic version    | 1.3.0               |
+| Enabled             | Yes                 |
+| Listed for parcels  | Yes                 |
+| Unit of measurement | ha                  |
+| Duration (years)    | 3                   |
+| Start date          | 2025-01-01          |
+| Display order       | 0                   |
+| Group ID            | —                   |
+| Availability        | partial             |
+| Payment             | £224 per ha         |
+| Payment method      | default-calculation |
 
 See the [configuration reference](./configuration-reference.md) for what each field means.
 
@@ -308,21 +308,21 @@ Overall result: **passed**.
 
 ### Configuration
 
-| Field                   | Value               |
-| ----------------------- | ------------------- |
-| Code                    | CSAM3               |
-| Description             | Herbal leys         |
-| Semantic version        | 1.2.0               |
-| Enabled                 | Yes                 |
-| Displayed to applicants | Yes                 |
-| Unit of measurement     | ha                  |
-| Duration (years)        | 3                   |
-| Start date              | 2025-01-01          |
-| Display order           | 0                   |
-| Group ID                | —                   |
-| Availability            | partial             |
-| Payment                 | £224 per ha         |
-| Payment method          | default-calculation |
+| Field               | Value               |
+| ------------------- | ------------------- |
+| Code                | CSAM3               |
+| Description         | Herbal leys         |
+| Semantic version    | 1.2.0               |
+| Enabled             | Yes                 |
+| Listed for parcels  | Yes                 |
+| Unit of measurement | ha                  |
+| Duration (years)    | 3                   |
+| Start date          | 2025-01-01          |
+| Display order       | 0                   |
+| Group ID            | —                   |
+| Availability        | partial             |
+| Payment             | £224 per ha         |
+| Payment method      | default-calculation |
 
 See the [configuration reference](./configuration-reference.md) for what each field means.
 
@@ -457,21 +457,21 @@ Overall result: **passed**.
 
 ### Configuration
 
-| Field                   | Value               |
-| ----------------------- | ------------------- |
-| Code                    | CSAM3               |
-| Description             | Herbal leys         |
-| Semantic version        | 1.1.0               |
-| Enabled                 | Yes                 |
-| Displayed to applicants | Yes                 |
-| Unit of measurement     | ha                  |
-| Duration (years)        | 1                   |
-| Start date              | 2025-01-01          |
-| Display order           | 8                   |
-| Group ID                | 4                   |
-| Availability            | —                   |
-| Payment                 | £224 per ha         |
-| Payment method          | default-calculation |
+| Field               | Value               |
+| ------------------- | ------------------- |
+| Code                | CSAM3               |
+| Description         | Herbal leys         |
+| Semantic version    | 1.1.0               |
+| Enabled             | Yes                 |
+| Listed for parcels  | Yes                 |
+| Unit of measurement | ha                  |
+| Duration (years)    | 1                   |
+| Start date          | 2025-01-01          |
+| Display order       | 8                   |
+| Group ID            | 4                   |
+| Availability        | —                   |
+| Payment             | £224 per ha         |
+| Payment method      | default-calculation |
 
 See the [configuration reference](./configuration-reference.md) for what each field means.
 
@@ -602,21 +602,21 @@ Overall result: **passed**.
 
 ### Configuration
 
-| Field                   | Value               |
-| ----------------------- | ------------------- |
-| Code                    | CSAM3               |
-| Description             | Herbal leys         |
-| Semantic version        | 1.0.0               |
-| Enabled                 | Yes                 |
-| Displayed to applicants | Yes                 |
-| Unit of measurement     | ha                  |
-| Duration (years)        | 1                   |
-| Start date              | 2025-01-01          |
-| Display order           | 8                   |
-| Group ID                | 4                   |
-| Availability            | —                   |
-| Payment                 | £224 per ha         |
-| Payment method          | default-calculation |
+| Field               | Value               |
+| ------------------- | ------------------- |
+| Code                | CSAM3               |
+| Description         | Herbal leys         |
+| Semantic version    | 1.0.0               |
+| Enabled             | Yes                 |
+| Listed for parcels  | Yes                 |
+| Unit of measurement | ha                  |
+| Duration (years)    | 1                   |
+| Start date          | 2025-01-01          |
+| Display order       | 8                   |
+| Group ID            | 4                   |
+| Availability        | —                   |
+| Payment             | £224 per ha         |
+| Payment method      | default-calculation |
 
 See the [configuration reference](./configuration-reference.md) for what each field means.
 

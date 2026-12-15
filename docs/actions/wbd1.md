@@ -8,21 +8,21 @@ Configured in `configurations/land-grants/actions_config/WBD1/`. 4 version(s) do
 
 ### Configuration
 
-| Field                   | Value               |
-| ----------------------- | ------------------- |
-| Code                    | WBD1                |
-| Description             | Manage ponds        |
-| Semantic version        | 1.3.0               |
-| Enabled                 | Yes                 |
-| Displayed to applicants | No                  |
-| Unit of measurement     | count               |
-| Duration (years)        | 3                   |
-| Start date              | 2026-10-18          |
-| Display order           | 0                   |
-| Group ID                | —                   |
-| Availability            | —                   |
-| Payment                 | £257 per count      |
-| Payment method          | default-calculation |
+| Field               | Value               |
+| ------------------- | ------------------- |
+| Code                | WBD1                |
+| Description         | Manage ponds        |
+| Semantic version    | 1.3.0               |
+| Enabled             | Yes                 |
+| Listed for parcels  | No                  |
+| Unit of measurement | count               |
+| Duration (years)    | 3                   |
+| Start date          | 2026-10-18          |
+| Display order       | 0                   |
+| Group ID            | —                   |
+| Availability        | —                   |
+| Payment             | £257 per count      |
+| Payment method      | default-calculation |
 
 See the [configuration reference](./configuration-reference.md) for what each field means.
 
@@ -189,21 +189,21 @@ Overall result: **not passed**.
 
 ### Configuration
 
-| Field                   | Value               |
-| ----------------------- | ------------------- |
-| Code                    | WBD1                |
-| Description             | Manage ponds        |
-| Semantic version        | 1.2.0               |
-| Enabled                 | Yes                 |
-| Displayed to applicants | Yes                 |
-| Unit of measurement     | count               |
-| Duration (years)        | 3                   |
-| Start date              | 2026-10-18          |
-| Display order           | 0                   |
-| Group ID                | —                   |
-| Availability            | —                   |
-| Payment                 | £257 per count      |
-| Payment method          | default-calculation |
+| Field               | Value               |
+| ------------------- | ------------------- |
+| Code                | WBD1                |
+| Description         | Manage ponds        |
+| Semantic version    | 1.2.0               |
+| Enabled             | Yes                 |
+| Listed for parcels  | Yes                 |
+| Unit of measurement | count               |
+| Duration (years)    | 3                   |
+| Start date          | 2026-10-18          |
+| Display order       | 0                   |
+| Group ID            | —                   |
+| Availability        | —                   |
+| Payment             | £257 per count      |
+| Payment method      | default-calculation |
 
 See the [configuration reference](./configuration-reference.md) for what each field means.
 
@@ -370,21 +370,21 @@ Overall result: **not passed**.
 
 ### Configuration
 
-| Field                   | Value               |
-| ----------------------- | ------------------- |
-| Code                    | WBD1                |
-| Description             | Manage ponds        |
-| Semantic version        | 1.1.0               |
-| Enabled                 | Yes                 |
-| Displayed to applicants | Yes                 |
-| Unit of measurement     | count               |
-| Duration (years)        | 3                   |
-| Start date              | 2026-10-18          |
-| Display order           | 0                   |
-| Group ID                | —                   |
-| Availability            | —                   |
-| Payment                 | £257 per count      |
-| Payment method          | default-calculation |
+| Field               | Value               |
+| ------------------- | ------------------- |
+| Code                | WBD1                |
+| Description         | Manage ponds        |
+| Semantic version    | 1.1.0               |
+| Enabled             | Yes                 |
+| Listed for parcels  | Yes                 |
+| Unit of measurement | count               |
+| Duration (years)    | 3                   |
+| Start date          | 2026-10-18          |
+| Display order       | 0                   |
+| Group ID            | —                   |
+| Availability        | —                   |
+| Payment             | £257 per count      |
+| Payment method      | default-calculation |
 
 See the [configuration reference](./configuration-reference.md) for what each field means.
 
@@ -530,21 +530,21 @@ Overall result: **passed**.
 
 ### Configuration
 
-| Field                   | Value               |
-| ----------------------- | ------------------- |
-| Code                    | WBD1                |
-| Description             | Manage ponds        |
-| Semantic version        | 1.0.0               |
-| Enabled                 | Yes                 |
-| Displayed to applicants | Yes                 |
-| Unit of measurement     | count               |
-| Duration (years)        | 3                   |
-| Start date              | 2026-10-18          |
-| Display order           | 0                   |
-| Group ID                | —                   |
-| Availability            | —                   |
-| Payment                 | £257 per count      |
-| Payment method          | default-calculation |
+| Field               | Value               |
+| ------------------- | ------------------- |
+| Code                | WBD1                |
+| Description         | Manage ponds        |
+| Semantic version    | 1.0.0               |
+| Enabled             | Yes                 |
+| Listed for parcels  | Yes                 |
+| Unit of measurement | count               |
+| Duration (years)    | 3                   |
+| Start date          | 2026-10-18          |
+| Display order       | 0                   |
+| Group ID            | —                   |
+| Availability        | —                   |
+| Payment             | £257 per count      |
+| Payment method      | default-calculation |
 
 See the [configuration reference](./configuration-reference.md) for what each field means.
 

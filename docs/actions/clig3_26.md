@@ -8,21 +8,21 @@ Configured in `configurations/land-grants/actions_config/CLIG3_26/`. 1 version(s
 
 ### Configuration
 
-| Field                   | Value                                          |
-| ----------------------- | ---------------------------------------------- |
-| Code                    | CLIG3_26                                       |
-| Description             | Manage grassland with very low nutrient inputs |
-| Semantic version        | 1.0.0                                          |
-| Enabled                 | Yes                                            |
-| Displayed to applicants | Yes                                            |
-| Unit of measurement     | ha                                             |
-| Duration (years)        | 3                                              |
-| Start date              | 2025-01-01                                     |
-| Display order           | 0                                              |
-| Group ID                | —                                              |
-| Availability            | total                                          |
-| Payment                 | £151 per ha                                    |
-| Payment method          | default-calculation                            |
+| Field               | Value                                          |
+| ------------------- | ---------------------------------------------- |
+| Code                | CLIG3_26                                       |
+| Description         | Manage grassland with very low nutrient inputs |
+| Semantic version    | 1.0.0                                          |
+| Enabled             | Yes                                            |
+| Listed for parcels  | Yes                                            |
+| Unit of measurement | ha                                             |
+| Duration (years)    | 3                                              |
+| Start date          | 2025-01-01                                     |
+| Display order       | 0                                              |
+| Group ID            | —                                              |
+| Availability        | total                                          |
+| Payment             | £151 per ha                                    |
+| Payment method      | default-calculation                            |
 
 See the [configuration reference](./configuration-reference.md) for what each field means.
 

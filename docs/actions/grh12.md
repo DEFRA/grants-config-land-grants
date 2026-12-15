@@ -8,21 +8,21 @@ Configured in `configurations/land-grants/actions_config/GRH12/`. 2 version(s) d
 
 ### Configuration
 
-| Field                   | Value                                             |
-| ----------------------- | ------------------------------------------------- |
-| Code                    | GRH12                                             |
-| Description             | Manage rough grassland and upland breeding waders |
-| Semantic version        | 1.1.0                                             |
-| Enabled                 | No                                                |
-| Displayed to applicants | No                                                |
-| Unit of measurement     | ha                                                |
-| Duration (years)        | 3                                                 |
-| Start date              | 2026-10-18                                        |
-| Display order           | 0                                                 |
-| Group ID                | —                                                 |
-| Availability            | partial                                           |
-| Payment                 | £203 per ha                                       |
-| Payment method          | default-calculation                               |
+| Field               | Value                                             |
+| ------------------- | ------------------------------------------------- |
+| Code                | GRH12                                             |
+| Description         | Manage rough grassland and upland breeding waders |
+| Semantic version    | 1.1.0                                             |
+| Enabled             | No                                                |
+| Listed for parcels  | No                                                |
+| Unit of measurement | ha                                                |
+| Duration (years)    | 3                                                 |
+| Start date          | 2026-10-18                                        |
+| Display order       | 0                                                 |
+| Group ID            | —                                                 |
+| Availability        | partial                                           |
+| Payment             | £203 per ha                                       |
+| Payment method      | default-calculation                               |
 
 See the [configuration reference](./configuration-reference.md) for what each field means.
 
@@ -126,21 +126,21 @@ See the [configuration reference](./configuration-reference.md) for what each fi
 
 ### Configuration
 
-| Field                   | Value                                             |
-| ----------------------- | ------------------------------------------------- |
-| Code                    | GRH12                                             |
-| Description             | Manage rough grassland and upland breeding waders |
-| Semantic version        | 1.0.0                                             |
-| Enabled                 | No                                                |
-| Displayed to applicants | No                                                |
-| Unit of measurement     | ha                                                |
-| Duration (years)        | 3                                                 |
-| Start date              | 2026-10-18                                        |
-| Display order           | 0                                                 |
-| Group ID                | —                                                 |
-| Availability            | partial                                           |
-| Payment                 | £203 per ha                                       |
-| Payment method          | default-calculation                               |
+| Field               | Value                                             |
+| ------------------- | ------------------------------------------------- |
+| Code                | GRH12                                             |
+| Description         | Manage rough grassland and upland breeding waders |
+| Semantic version    | 1.0.0                                             |
+| Enabled             | No                                                |
+| Listed for parcels  | No                                                |
+| Unit of measurement | ha                                                |
+| Duration (years)    | 3                                                 |
+| Start date          | 2026-10-18                                        |
+| Display order       | 0                                                 |
+| Group ID            | —                                                 |
+| Availability        | partial                                           |
+| Payment             | £203 per ha                                       |
+| Payment method      | default-calculation                               |
 
 See the [configuration reference](./configuration-reference.md) for what each field means.
 

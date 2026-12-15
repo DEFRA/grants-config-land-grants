@@ -8,21 +8,21 @@ Configured in `configurations/land-grants/actions_config/SCR2/`. 3 version(s) do
 
 ### Configuration
 
-| Field                   | Value                                 |
-| ----------------------- | ------------------------------------- |
-| Code                    | SCR2                                  |
-| Description             | Manage scrub and open habitat mosaics |
-| Semantic version        | 1.2.0                                 |
-| Enabled                 | Yes                                   |
-| Displayed to applicants | No                                    |
-| Unit of measurement     | ha                                    |
-| Duration (years)        | 3                                     |
-| Start date              | 2026-10-18                            |
-| Display order           | 0                                     |
-| Group ID                | —                                     |
-| Availability            | partial                               |
-| Payment                 | £350 per ha                           |
-| Payment method          | default-calculation                   |
+| Field               | Value                                 |
+| ------------------- | ------------------------------------- |
+| Code                | SCR2                                  |
+| Description         | Manage scrub and open habitat mosaics |
+| Semantic version    | 1.2.0                                 |
+| Enabled             | Yes                                   |
+| Listed for parcels  | No                                    |
+| Unit of measurement | ha                                    |
+| Duration (years)    | 3                                     |
+| Start date          | 2026-10-18                            |
+| Display order       | 0                                     |
+| Group ID            | —                                     |
+| Availability        | partial                               |
+| Payment             | £350 per ha                           |
+| Payment method      | default-calculation                   |
 
 See the [configuration reference](./configuration-reference.md) for what each field means.
 
@@ -157,21 +157,21 @@ Overall result: **passed**.
 
 ### Configuration
 
-| Field                   | Value                                 |
-| ----------------------- | ------------------------------------- |
-| Code                    | SCR2                                  |
-| Description             | Manage scrub and open habitat mosaics |
-| Semantic version        | 1.1.0                                 |
-| Enabled                 | Yes                                   |
-| Displayed to applicants | Yes                                   |
-| Unit of measurement     | ha                                    |
-| Duration (years)        | 3                                     |
-| Start date              | 2026-10-18                            |
-| Display order           | 0                                     |
-| Group ID                | —                                     |
-| Availability            | partial                               |
-| Payment                 | £350 per ha                           |
-| Payment method          | default-calculation                   |
+| Field               | Value                                 |
+| ------------------- | ------------------------------------- |
+| Code                | SCR2                                  |
+| Description         | Manage scrub and open habitat mosaics |
+| Semantic version    | 1.1.0                                 |
+| Enabled             | Yes                                   |
+| Listed for parcels  | Yes                                   |
+| Unit of measurement | ha                                    |
+| Duration (years)    | 3                                     |
+| Start date          | 2026-10-18                            |
+| Display order       | 0                                     |
+| Group ID            | —                                     |
+| Availability        | partial                               |
+| Payment             | £350 per ha                           |
+| Payment method      | default-calculation                   |
 
 See the [configuration reference](./configuration-reference.md) for what each field means.
 
@@ -306,21 +306,21 @@ Overall result: **passed**.
 
 ### Configuration
 
-| Field                   | Value                                 |
-| ----------------------- | ------------------------------------- |
-| Code                    | SCR2                                  |
-| Description             | Manage scrub and open habitat mosaics |
-| Semantic version        | 1.0.1                                 |
-| Enabled                 | Yes                                   |
-| Displayed to applicants | Yes                                   |
-| Unit of measurement     | ha                                    |
-| Duration (years)        | 3                                     |
-| Start date              | 2026-10-18                            |
-| Display order           | 0                                     |
-| Group ID                | —                                     |
-| Availability            | —                                     |
-| Payment                 | £350 per ha                           |
-| Payment method          | default-calculation                   |
+| Field               | Value                                 |
+| ------------------- | ------------------------------------- |
+| Code                | SCR2                                  |
+| Description         | Manage scrub and open habitat mosaics |
+| Semantic version    | 1.0.1                                 |
+| Enabled             | Yes                                   |
+| Listed for parcels  | Yes                                   |
+| Unit of measurement | ha                                    |
+| Duration (years)    | 3                                     |
+| Start date          | 2026-10-18                            |
+| Display order       | 0                                     |
+| Group ID            | —                                     |
+| Availability        | —                                     |
+| Payment             | £350 per ha                           |
+| Payment method      | default-calculation                   |
 
 See the [configuration reference](./configuration-reference.md) for what each field means.
 
