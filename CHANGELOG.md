@@ -1,5 +1,11 @@
 # grants-config-land-grants
 
+## 0.43.1
+
+### Patch Changes
+
+- 09e9432: Update rule description on GRH10
+
 ## 0.43.0
 
 ### Minor Changes
