@@ -14,7 +14,7 @@ Configured in `configurations/land-grants/actions_config/GRH12/`. 2 version(s) d
 | Description             | Manage rough grassland and upland breeding waders |
 | Semantic version        | 1.1.0                                             |
 | Enabled                 | No                                                |
-| Displayed to applicants | No                                                |
+| Returned by Parcels API | No                                                |
 | Unit of measurement     | ha                                                |
 | Duration (years)        | 3                                                 |
 | Start date              | 2026-10-18                                        |
@@ -132,7 +132,7 @@ See the [configuration reference](./configuration-reference.md) for what each fi
 | Description             | Manage rough grassland and upland breeding waders |
 | Semantic version        | 1.0.0                                             |
 | Enabled                 | No                                                |
-| Displayed to applicants | No                                                |
+| Returned by Parcels API | No                                                |
 | Unit of measurement     | ha                                                |
 | Duration (years)        | 3                                                 |
 | Start date              | 2026-10-18                                        |

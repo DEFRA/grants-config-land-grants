@@ -14,7 +14,7 @@ Configured in `configurations/land-grants/actions_config/CLIG3/`. 3 version(s) d
 | Description             | Manage grassland with very low nutrient inputs |
 | Semantic version        | 1.2.0                                          |
 | Enabled                 | Yes                                            |
-| Displayed to applicants | No                                             |
+| Returned by Parcels API | No                                             |
 | Unit of measurement     | ha                                             |
 | Duration (years)        | 3                                              |
 | Start date              | 2025-01-01                                     |
@@ -219,7 +219,7 @@ Overall result: **not passed**.
 | Description             | Manage grassland with very low nutrient inputs |
 | Semantic version        | 1.1.0                                          |
 | Enabled                 | Yes                                            |
-| Displayed to applicants | Yes                                            |
+| Returned by Parcels API | Yes                                            |
 | Unit of measurement     | ha                                             |
 | Duration (years)        | 3                                              |
 | Start date              | 2025-01-01                                     |
@@ -424,7 +424,7 @@ Overall result: **not passed**.
 | Description             | Manage grassland with very low nutrient inputs |
 | Semantic version        | 1.0.0                                          |
 | Enabled                 | Yes                                            |
-| Displayed to applicants | Yes                                            |
+| Returned by Parcels API | Yes                                            |
 | Unit of measurement     | ha                                             |
 | Duration (years)        | 1                                              |
 | Start date              | 2025-01-01                                     |

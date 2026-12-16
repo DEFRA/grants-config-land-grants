@@ -12,7 +12,7 @@ Configured in `configurations/land-grants/actions_config/UPL8/`. 3 version(s) do
 | Description             | Shepherding livestock on moorland (remove stock for at least 4 months) |
 | Semantic version        | 1.2.0                                                                  |
 | Enabled                 | Yes                                                                    |
-| Displayed to applicants | No                                                                     |
+| Returned by Parcels API | No                                                                     |
 | Unit of measurement     | ha                                                                     |
 | Duration (years)        | 1                                                                      |
 | Start date              | 2025-01-01                                                             |
@@ -228,7 +228,7 @@ Overall result: **not passed**.
 | Description             | Shepherding livestock on moorland (remove stock for at least 4 months) |
 | Semantic version        | 1.1.0                                                                  |
 | Enabled                 | Yes                                                                    |
-| Displayed to applicants | Yes                                                                    |
+| Returned by Parcels API | Yes                                                                    |
 | Unit of measurement     | ha                                                                     |
 | Duration (years)        | 1                                                                      |
 | Start date              | 2025-01-01                                                             |
@@ -444,7 +444,7 @@ Overall result: **not passed**.
 | Description             | Shepherding livestock on moorland (remove stock for at least 4 months) |
 | Semantic version        | 1.0.0                                                                  |
 | Enabled                 | Yes                                                                    |
-| Displayed to applicants | Yes                                                                    |
+| Returned by Parcels API | Yes                                                                    |
 | Unit of measurement     | ha                                                                     |
 | Duration (years)        | 1                                                                      |
 | Start date              | 2025-01-01                                                             |

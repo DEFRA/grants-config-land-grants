@@ -14,7 +14,7 @@ Configured in `configurations/land-grants/actions_config/WBD1/`. 4 version(s) do
 | Description             | Manage ponds        |
 | Semantic version        | 1.3.0               |
 | Enabled                 | Yes                 |
-| Displayed to applicants | No                  |
+| Returned by Parcels API | No                  |
 | Unit of measurement     | count               |
 | Duration (years)        | 3                   |
 | Start date              | 2026-10-18          |
@@ -195,7 +195,7 @@ Overall result: **not passed**.
 | Description             | Manage ponds        |
 | Semantic version        | 1.2.0               |
 | Enabled                 | Yes                 |
-| Displayed to applicants | Yes                 |
+| Returned by Parcels API | Yes                 |
 | Unit of measurement     | count               |
 | Duration (years)        | 3                   |
 | Start date              | 2026-10-18          |
@@ -376,7 +376,7 @@ Overall result: **not passed**.
 | Description             | Manage ponds        |
 | Semantic version        | 1.1.0               |
 | Enabled                 | Yes                 |
-| Displayed to applicants | Yes                 |
+| Returned by Parcels API | Yes                 |
 | Unit of measurement     | count               |
 | Duration (years)        | 3                   |
 | Start date              | 2026-10-18          |
@@ -536,7 +536,7 @@ Overall result: **passed**.
 | Description             | Manage ponds        |
 | Semantic version        | 1.0.0               |
 | Enabled                 | Yes                 |
-| Displayed to applicants | Yes                 |
+| Returned by Parcels API | Yes                 |
 | Unit of measurement     | count               |
 | Duration (years)        | 3                   |
 | Start date              | 2026-10-18          |

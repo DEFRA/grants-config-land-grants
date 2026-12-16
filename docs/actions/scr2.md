@@ -14,7 +14,7 @@ Configured in `configurations/land-grants/actions_config/SCR2/`. 3 version(s) do
 | Description             | Manage scrub and open habitat mosaics |
 | Semantic version        | 1.2.0                                 |
 | Enabled                 | Yes                                   |
-| Displayed to applicants | No                                    |
+| Returned by Parcels API | No                                    |
 | Unit of measurement     | ha                                    |
 | Duration (years)        | 3                                     |
 | Start date              | 2026-10-18                            |
@@ -163,7 +163,7 @@ Overall result: **passed**.
 | Description             | Manage scrub and open habitat mosaics |
 | Semantic version        | 1.1.0                                 |
 | Enabled                 | Yes                                   |
-| Displayed to applicants | Yes                                   |
+| Returned by Parcels API | Yes                                   |
 | Unit of measurement     | ha                                    |
 | Duration (years)        | 3                                     |
 | Start date              | 2026-10-18                            |
@@ -312,7 +312,7 @@ Overall result: **passed**.
 | Description             | Manage scrub and open habitat mosaics |
 | Semantic version        | 1.0.1                                 |
 | Enabled                 | Yes                                   |
-| Displayed to applicants | Yes                                   |
+| Returned by Parcels API | Yes                                   |
 | Unit of measurement     | ha                                    |
 | Duration (years)        | 3                                     |
 | Start date              | 2026-10-18                            |

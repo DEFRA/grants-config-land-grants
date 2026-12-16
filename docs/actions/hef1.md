@@ -14,7 +14,7 @@ Configured in `configurations/land-grants/actions_config/HEF1/`. 4 version(s) do
 | Description             | Maintain weatherproof traditional farm or forestry buildings |
 | Semantic version        | 1.3.0                                                        |
 | Enabled                 | Yes                                                          |
-| Displayed to applicants | No                                                           |
+| Returned by Parcels API | No                                                           |
 | Unit of measurement     | sqm                                                          |
 | Duration (years)        | 3                                                            |
 | Start date              | 2026-10-18                                                   |
@@ -104,7 +104,7 @@ See the [configuration reference](./configuration-reference.md) for what each fi
 | Description             | Maintain weatherproof traditional farm or forestry buildings |
 | Semantic version        | 1.2.0                                                        |
 | Enabled                 | Yes                                                          |
-| Displayed to applicants | Yes                                                          |
+| Returned by Parcels API | Yes                                                          |
 | Unit of measurement     | sqm                                                          |
 | Duration (years)        | 3                                                            |
 | Start date              | 2026-10-18                                                   |
@@ -194,7 +194,7 @@ See the [configuration reference](./configuration-reference.md) for what each fi
 | Description             | Maintain weatherproof traditional farm or forestry buildings |
 | Semantic version        | 1.1.0                                                        |
 | Enabled                 | Yes                                                          |
-| Displayed to applicants | Yes                                                          |
+| Returned by Parcels API | Yes                                                          |
 | Unit of measurement     | sqm                                                          |
 | Duration (years)        | 3                                                            |
 | Start date              | 2026-10-18                                                   |
@@ -276,7 +276,7 @@ See the [configuration reference](./configuration-reference.md) for what each fi
 | Description             | Maintain weatherproof traditional farm or forestry buildings |
 | Semantic version        | 1.0.0                                                        |
 | Enabled                 | Yes                                                          |
-| Displayed to applicants | Yes                                                          |
+| Returned by Parcels API | Yes                                                          |
 | Unit of measurement     | sqm                                                          |
 | Duration (years)        | 3                                                            |
 | Start date              | 2026-10-18                                                   |

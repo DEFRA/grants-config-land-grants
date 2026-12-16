@@ -14,7 +14,7 @@ Configured in `configurations/land-grants/actions_config/BND2/`. 2 version(s) do
 | Description             | Maintain earth banks or stone-faced hedgebanks |
 | Semantic version        | 1.1.0                                          |
 | Enabled                 | Yes                                            |
-| Displayed to applicants | No                                             |
+| Returned by Parcels API | No                                             |
 | Unit of measurement     | m                                              |
 | Duration (years)        | 3                                              |
 | Start date              | 2026-10-18                                     |
@@ -115,7 +115,7 @@ See the [configuration reference](./configuration-reference.md) for what each fi
 | Description             | Maintain earth banks or stone-faced hedgebanks |
 | Semantic version        | 1.0.0                                          |
 | Enabled                 | Yes                                            |
-| Displayed to applicants | Yes                                            |
+| Returned by Parcels API | Yes                                            |
 | Unit of measurement     | m                                              |
 | Duration (years)        | 3                                              |
 | Start date              | 2026-10-18                                     |

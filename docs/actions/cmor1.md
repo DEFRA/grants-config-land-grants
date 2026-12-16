@@ -12,7 +12,7 @@ Configured in `configurations/land-grants/actions_config/CMOR1/`. 3 version(s) d
 | Description             | Assess moorland and produce a written record |
 | Semantic version        | 2.1.0                                        |
 | Enabled                 | Yes                                          |
-| Displayed to applicants | Yes                                          |
+| Returned by Parcels API | Yes                                          |
 | Unit of measurement     | ha                                           |
 | Duration (years)        | 1                                            |
 | Start date              | 2025-01-01                                   |
@@ -192,7 +192,7 @@ Overall result: **not passed**.
 | Description             | Assess moorland and produce a written record |
 | Semantic version        | 2.0.0                                        |
 | Enabled                 | Yes                                          |
-| Displayed to applicants | Yes                                          |
+| Returned by Parcels API | Yes                                          |
 | Unit of measurement     | ha                                           |
 | Duration (years)        | 1                                            |
 | Start date              | 2025-01-01                                   |
@@ -369,7 +369,7 @@ Overall result: **not passed**.
 | Description             | Assess moorland and produce a written record |
 | Semantic version        | 1.0.0                                        |
 | Enabled                 | Yes                                          |
-| Displayed to applicants | Yes                                          |
+| Returned by Parcels API | Yes                                          |
 | Unit of measurement     | ha                                           |
 | Duration (years)        | 1                                            |
 | Start date              | 2025-01-01                                   |

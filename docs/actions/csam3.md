@@ -14,7 +14,7 @@ Configured in `configurations/land-grants/actions_config/CSAM3/`. 5 version(s) d
 | Description             | Herbal leys         |
 | Semantic version        | 1.4.0               |
 | Enabled                 | Yes                 |
-| Displayed to applicants | No                  |
+| Returned by Parcels API | No                  |
 | Unit of measurement     | ha                  |
 | Duration (years)        | 3                   |
 | Start date              | 2025-01-01          |
@@ -164,7 +164,7 @@ Overall result: **passed**.
 | Description             | Herbal leys         |
 | Semantic version        | 1.3.0               |
 | Enabled                 | Yes                 |
-| Displayed to applicants | Yes                 |
+| Returned by Parcels API | Yes                 |
 | Unit of measurement     | ha                  |
 | Duration (years)        | 3                   |
 | Start date              | 2025-01-01          |
@@ -314,7 +314,7 @@ Overall result: **passed**.
 | Description             | Herbal leys         |
 | Semantic version        | 1.2.0               |
 | Enabled                 | Yes                 |
-| Displayed to applicants | Yes                 |
+| Returned by Parcels API | Yes                 |
 | Unit of measurement     | ha                  |
 | Duration (years)        | 3                   |
 | Start date              | 2025-01-01          |
@@ -463,7 +463,7 @@ Overall result: **passed**.
 | Description             | Herbal leys         |
 | Semantic version        | 1.1.0               |
 | Enabled                 | Yes                 |
-| Displayed to applicants | Yes                 |
+| Returned by Parcels API | Yes                 |
 | Unit of measurement     | ha                  |
 | Duration (years)        | 1                   |
 | Start date              | 2025-01-01          |
@@ -608,7 +608,7 @@ Overall result: **passed**.
 | Description             | Herbal leys         |
 | Semantic version        | 1.0.0               |
 | Enabled                 | Yes                 |
-| Displayed to applicants | Yes                 |
+| Returned by Parcels API | Yes                 |
 | Unit of measurement     | ha                  |
 | Duration (years)        | 1                   |
 | Start date              | 2025-01-01          |

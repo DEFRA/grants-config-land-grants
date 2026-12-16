@@ -12,7 +12,7 @@ Configured in `configurations/land-grants/actions_config/UPL1/`. 6 version(s) do
 | Description             | Moderate livestock grazing on moorland |
 | Semantic version        | 3.3.0                                  |
 | Enabled                 | Yes                                    |
-| Displayed to applicants | No                                     |
+| Returned by Parcels API | No                                     |
 | Unit of measurement     | ha                                     |
 | Duration (years)        | 1                                      |
 | Start date              | 2025-01-01                             |
@@ -228,7 +228,7 @@ Overall result: **not passed**.
 | Description             | Moderate livestock grazing on moorland |
 | Semantic version        | 3.2.0                                  |
 | Enabled                 | Yes                                    |
-| Displayed to applicants | Yes                                    |
+| Returned by Parcels API | Yes                                    |
 | Unit of measurement     | ha                                     |
 | Duration (years)        | 1                                      |
 | Start date              | 2025-01-01                             |
@@ -444,7 +444,7 @@ Overall result: **not passed**.
 | Description             | Moderate livestock grazing on moorland |
 | Semantic version        | 3.1.0                                  |
 | Enabled                 | Yes                                    |
-| Displayed to applicants | Yes                                    |
+| Returned by Parcels API | Yes                                    |
 | Unit of measurement     | ha                                     |
 | Duration (years)        | 1                                      |
 | Start date              | 2025-01-01                             |
@@ -657,7 +657,7 @@ Overall result: **not passed**.
 | Description             | Moderate livestock grazing on moorland |
 | Semantic version        | 3.0.0                                  |
 | Enabled                 | Yes                                    |
-| Displayed to applicants | Yes                                    |
+| Returned by Parcels API | Yes                                    |
 | Unit of measurement     | ha                                     |
 | Duration (years)        | 1                                      |
 | Start date              | 2025-01-01                             |
@@ -869,7 +869,7 @@ Overall result: **not passed**.
 | Description             | Moderate livestock grazing on moorland |
 | Semantic version        | 2.0.0                                  |
 | Enabled                 | Yes                                    |
-| Displayed to applicants | Yes                                    |
+| Returned by Parcels API | Yes                                    |
 | Unit of measurement     | ha                                     |
 | Duration (years)        | 1                                      |
 | Start date              | 2025-01-01                             |
@@ -1056,7 +1056,7 @@ Overall result: **not passed**.
 | Description             | Moderate livestock grazing on moorland |
 | Semantic version        | 1.0.0                                  |
 | Enabled                 | Yes                                    |
-| Displayed to applicants | Yes                                    |
+| Returned by Parcels API | Yes                                    |
 | Unit of measurement     | ha                                     |
 | Duration (years)        | 1                                      |
 | Start date              | 2025-01-01                             |

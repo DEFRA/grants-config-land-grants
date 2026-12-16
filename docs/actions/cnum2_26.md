@@ -14,7 +14,7 @@ Configured in `configurations/land-grants/actions_config/CNUM2_26/`. 1 version(s
 | Description             | Legumes on improved grassland |
 | Semantic version        | 1.0.0                         |
 | Enabled                 | Yes                           |
-| Displayed to applicants | Yes                           |
+| Returned by Parcels API | Yes                           |
 | Unit of measurement     | ha                            |
 | Duration (years)        | 3                             |
 | Start date              | 2026-10-18                    |
