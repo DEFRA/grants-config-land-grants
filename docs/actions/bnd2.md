@@ -8,21 +8,21 @@ Configured in `configurations/land-grants/actions_config/BND2/`. 2 version(s) do
 
 ### Configuration
 
-| Field               | Value                                          |
-| ------------------- | ---------------------------------------------- |
-| Code                | BND2                                           |
-| Description         | Maintain earth banks or stone-faced hedgebanks |
-| Semantic version    | 1.1.0                                          |
-| Enabled             | Yes                                            |
-| Listed for parcels  | No                                             |
-| Unit of measurement | m                                              |
-| Duration (years)    | 3                                              |
-| Start date          | 2026-10-18                                     |
-| Display order       | 0                                              |
-| Group ID            | —                                              |
-| Availability        | partial                                        |
-| Payment             | £0.11 per m                                    |
-| Payment method      | default-calculation                            |
+| Field                   | Value                                          |
+| ----------------------- | ---------------------------------------------- |
+| Code                    | BND2                                           |
+| Description             | Maintain earth banks or stone-faced hedgebanks |
+| Semantic version        | 1.1.0                                          |
+| Enabled                 | Yes                                            |
+| Returned by Parcels API | No                                             |
+| Unit of measurement     | m                                              |
+| Duration (years)        | 3                                              |
+| Start date              | 2026-10-18                                     |
+| Display order           | 0                                              |
+| Group ID                | —                                              |
+| Availability            | partial                                        |
+| Payment                 | £0.11 per m                                    |
+| Payment method          | default-calculation                            |
 
 See the [configuration reference](./configuration-reference.md) for what each field means.
 
@@ -109,21 +109,21 @@ See the [configuration reference](./configuration-reference.md) for what each fi
 
 ### Configuration
 
-| Field               | Value                                          |
-| ------------------- | ---------------------------------------------- |
-| Code                | BND2                                           |
-| Description         | Maintain earth banks or stone-faced hedgebanks |
-| Semantic version    | 1.0.0                                          |
-| Enabled             | Yes                                            |
-| Listed for parcels  | Yes                                            |
-| Unit of measurement | m                                              |
-| Duration (years)    | 3                                              |
-| Start date          | 2026-10-18                                     |
-| Display order       | 0                                              |
-| Group ID            | —                                              |
-| Availability        | partial                                        |
-| Payment             | £0.11 per m                                    |
-| Payment method      | default-calculation                            |
+| Field                   | Value                                          |
+| ----------------------- | ---------------------------------------------- |
+| Code                    | BND2                                           |
+| Description             | Maintain earth banks or stone-faced hedgebanks |
+| Semantic version        | 1.0.0                                          |
+| Enabled                 | Yes                                            |
+| Returned by Parcels API | Yes                                            |
+| Unit of measurement     | m                                              |
+| Duration (years)        | 3                                              |
+| Start date              | 2026-10-18                                     |
+| Display order           | 0                                              |
+| Group ID                | —                                              |
+| Availability            | partial                                        |
+| Payment                 | £0.11 per m                                    |
+| Payment method          | default-calculation                            |
 
 See the [configuration reference](./configuration-reference.md) for what each field means.
 

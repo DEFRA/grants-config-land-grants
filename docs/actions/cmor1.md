@@ -6,21 +6,21 @@ Configured in `configurations/land-grants/actions_config/CMOR1/`. 3 version(s) d
 
 ### Configuration
 
-| Field               | Value                                        |
-| ------------------- | -------------------------------------------- |
-| Code                | CMOR1                                        |
-| Description         | Assess moorland and produce a written record |
-| Semantic version    | 2.1.0                                        |
-| Enabled             | Yes                                          |
-| Listed for parcels  | Yes                                          |
-| Unit of measurement | ha                                           |
-| Duration (years)    | 1                                            |
-| Start date          | 2025-01-01                                   |
-| Display order       | 1                                            |
-| Group ID            | 1                                            |
-| Availability        | total                                        |
-| Payment             | £10.6 per ha                                 |
-| Payment method      | default-calculation                          |
+| Field                   | Value                                        |
+| ----------------------- | -------------------------------------------- |
+| Code                    | CMOR1                                        |
+| Description             | Assess moorland and produce a written record |
+| Semantic version        | 2.1.0                                        |
+| Enabled                 | Yes                                          |
+| Returned by Parcels API | Yes                                          |
+| Unit of measurement     | ha                                           |
+| Duration (years)        | 1                                            |
+| Start date              | 2025-01-01                                   |
+| Display order           | 1                                            |
+| Group ID                | 1                                            |
+| Availability            | total                                        |
+| Payment                 | £10.6 per ha                                 |
+| Payment method          | default-calculation                          |
 
 See the [configuration reference](./configuration-reference.md) for what each field means.
 
@@ -186,21 +186,21 @@ Overall result: **not passed**.
 
 ### Configuration
 
-| Field               | Value                                        |
-| ------------------- | -------------------------------------------- |
-| Code                | CMOR1                                        |
-| Description         | Assess moorland and produce a written record |
-| Semantic version    | 2.0.0                                        |
-| Enabled             | Yes                                          |
-| Listed for parcels  | Yes                                          |
-| Unit of measurement | ha                                           |
-| Duration (years)    | 1                                            |
-| Start date          | 2025-01-01                                   |
-| Display order       | 1                                            |
-| Group ID            | 1                                            |
-| Availability        | —                                            |
-| Payment             | £10.6 per ha                                 |
-| Payment method      | default-calculation                          |
+| Field                   | Value                                        |
+| ----------------------- | -------------------------------------------- |
+| Code                    | CMOR1                                        |
+| Description             | Assess moorland and produce a written record |
+| Semantic version        | 2.0.0                                        |
+| Enabled                 | Yes                                          |
+| Returned by Parcels API | Yes                                          |
+| Unit of measurement     | ha                                           |
+| Duration (years)        | 1                                            |
+| Start date              | 2025-01-01                                   |
+| Display order           | 1                                            |
+| Group ID                | 1                                            |
+| Availability            | —                                            |
+| Payment                 | £10.6 per ha                                 |
+| Payment method          | default-calculation                          |
 
 See the [configuration reference](./configuration-reference.md) for what each field means.
 
@@ -363,21 +363,21 @@ Overall result: **not passed**.
 
 ### Configuration
 
-| Field               | Value                                        |
-| ------------------- | -------------------------------------------- |
-| Code                | CMOR1                                        |
-| Description         | Assess moorland and produce a written record |
-| Semantic version    | 1.0.0                                        |
-| Enabled             | Yes                                          |
-| Listed for parcels  | Yes                                          |
-| Unit of measurement | ha                                           |
-| Duration (years)    | 1                                            |
-| Start date          | 2025-01-01                                   |
-| Display order       | 1                                            |
-| Group ID            | 1                                            |
-| Availability        | —                                            |
-| Payment             | £10.6 per ha                                 |
-| Payment method      | default-calculation                          |
+| Field                   | Value                                        |
+| ----------------------- | -------------------------------------------- |
+| Code                    | CMOR1                                        |
+| Description             | Assess moorland and produce a written record |
+| Semantic version        | 1.0.0                                        |
+| Enabled                 | Yes                                          |
+| Returned by Parcels API | Yes                                          |
+| Unit of measurement     | ha                                           |
+| Duration (years)        | 1                                            |
+| Start date              | 2025-01-01                                   |
+| Display order           | 1                                            |
+| Group ID                | 1                                            |
+| Availability            | —                                            |
+| Payment                 | £10.6 per ha                                 |
+| Payment method          | default-calculation                          |
 
 See the [configuration reference](./configuration-reference.md) for what each field means.
 

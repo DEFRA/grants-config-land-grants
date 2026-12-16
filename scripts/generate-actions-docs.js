@@ -95,7 +95,7 @@ function renderConfigTable(config) {
     ['Description', config.description],
     ['Semantic version', config.semanticVersion],
     ['Enabled', yesNo(config.enabled)],
-    ['Listed for parcels', yesNo(config.display)],
+    ['Returned by Parcels API', yesNo(config.display)],
     ['Unit of measurement', config.applicationUnitOfMeasurement],
     ['Duration (years)', config.durationYears],
     ['Start date', config.startDate],
@@ -372,7 +372,7 @@ fields are permitted (\`allowUnknown\`).
 | \`displayOrder\` | number | Sort order in the UI. |
 | \`groupId\` | integer \\| null | Action grouping. |
 | \`enabled\` | boolean (required) | Whether the action is switched on (see [the flags](#the-enabled-and-display-flags)). |
-| \`display\` | boolean (required) | Whether an enabled action is listed for parcels (see [the flags](#the-enabled-and-display-flags)). |
+| \`display\` | boolean (required) | Whether an enabled action is returned by the Parcels API (see [the flags](#the-enabled-and-display-flags)). |
 | \`guidanceUrl\` | URI | Link to the GOV.UK guidance. |
 | \`availability\` | \`{ type: 'total' \\| 'partial' }\` \\| null | Whether the whole parcel or a subset can be applied for. |
 | \`payment\` | object \\| null | Legacy flat-rate field (\`ratePerUnitGbp\`). |
@@ -382,10 +382,9 @@ fields are permitted (\`allowUnknown\`).
 
 ## The \`enabled\` and \`display\` flags
 
-The \`enabled\` flag is the on/off switch for an action.
+Switching an action off, via the \`enabled\` flag, stops it being offered, e.g. via the Parcels API; applications that already include it can still be validated and paid.
 
-Configurations cannot be deleted or changed once published, so to switch an
-action off, publish a new version with \`enabled\` set to false.
+Configurations cannot be deleted or changed once published, so to prevent an action from being offered, publish a new version with \`enabled\` set to false.
 
 The \`display\` flag decides whether an enabled action is listed among the
 actions an applicant can choose for a parcel.
@@ -397,7 +396,7 @@ action \`PA3\`).
 | \`enabled\` | \`display\` | Intended for |
 | --- | --- | --- |
 | true | true | An action applicants can choose for a parcel. |
-| true | false | An action that must not be listed for parcels, either because it is needed for another purpose (such as \`PA3\`) or because it is being withdrawn ahead of being switched off. |
+| true | false | An action that must not be returned by the Parcels API, either because it is needed for another purpose (such as \`PA3\`) or because it is being withdrawn ahead of being switched off. |
 | false | either | An action that is switched off, since \`display\` only matters when \`enabled\` is true. |
 
 ## Rules

@@ -8,21 +8,21 @@ Configured in `configurations/land-grants/actions_config/HEF1/`. 4 version(s) do
 
 ### Configuration
 
-| Field               | Value                                                        |
-| ------------------- | ------------------------------------------------------------ |
-| Code                | HEF1                                                         |
-| Description         | Maintain weatherproof traditional farm or forestry buildings |
-| Semantic version    | 1.3.0                                                        |
-| Enabled             | Yes                                                          |
-| Listed for parcels  | No                                                           |
-| Unit of measurement | sqm                                                          |
-| Duration (years)    | 3                                                            |
-| Start date          | 2026-10-18                                                   |
-| Display order       | 0                                                            |
-| Group ID            | —                                                            |
-| Availability        | partial                                                      |
-| Payment             | £5 per sqm                                                   |
-| Payment method      | default-calculation                                          |
+| Field                   | Value                                                        |
+| ----------------------- | ------------------------------------------------------------ |
+| Code                    | HEF1                                                         |
+| Description             | Maintain weatherproof traditional farm or forestry buildings |
+| Semantic version        | 1.3.0                                                        |
+| Enabled                 | Yes                                                          |
+| Returned by Parcels API | No                                                           |
+| Unit of measurement     | sqm                                                          |
+| Duration (years)        | 3                                                            |
+| Start date              | 2026-10-18                                                   |
+| Display order           | 0                                                            |
+| Group ID                | —                                                            |
+| Availability            | partial                                                      |
+| Payment                 | £5 per sqm                                                   |
+| Payment method          | default-calculation                                          |
 
 See the [configuration reference](./configuration-reference.md) for what each field means.
 
@@ -98,21 +98,21 @@ See the [configuration reference](./configuration-reference.md) for what each fi
 
 ### Configuration
 
-| Field               | Value                                                        |
-| ------------------- | ------------------------------------------------------------ |
-| Code                | HEF1                                                         |
-| Description         | Maintain weatherproof traditional farm or forestry buildings |
-| Semantic version    | 1.2.0                                                        |
-| Enabled             | Yes                                                          |
-| Listed for parcels  | Yes                                                          |
-| Unit of measurement | sqm                                                          |
-| Duration (years)    | 3                                                            |
-| Start date          | 2026-10-18                                                   |
-| Display order       | 0                                                            |
-| Group ID            | —                                                            |
-| Availability        | partial                                                      |
-| Payment             | £5 per sqm                                                   |
-| Payment method      | default-calculation                                          |
+| Field                   | Value                                                        |
+| ----------------------- | ------------------------------------------------------------ |
+| Code                    | HEF1                                                         |
+| Description             | Maintain weatherproof traditional farm or forestry buildings |
+| Semantic version        | 1.2.0                                                        |
+| Enabled                 | Yes                                                          |
+| Returned by Parcels API | Yes                                                          |
+| Unit of measurement     | sqm                                                          |
+| Duration (years)        | 3                                                            |
+| Start date              | 2026-10-18                                                   |
+| Display order           | 0                                                            |
+| Group ID                | —                                                            |
+| Availability            | partial                                                      |
+| Payment                 | £5 per sqm                                                   |
+| Payment method          | default-calculation                                          |
 
 See the [configuration reference](./configuration-reference.md) for what each field means.
 
@@ -188,21 +188,21 @@ See the [configuration reference](./configuration-reference.md) for what each fi
 
 ### Configuration
 
-| Field               | Value                                                        |
-| ------------------- | ------------------------------------------------------------ |
-| Code                | HEF1                                                         |
-| Description         | Maintain weatherproof traditional farm or forestry buildings |
-| Semantic version    | 1.1.0                                                        |
-| Enabled             | Yes                                                          |
-| Listed for parcels  | Yes                                                          |
-| Unit of measurement | sqm                                                          |
-| Duration (years)    | 3                                                            |
-| Start date          | 2026-10-18                                                   |
-| Display order       | 0                                                            |
-| Group ID            | —                                                            |
-| Availability        | —                                                            |
-| Payment             | £5 per sqm                                                   |
-| Payment method      | default-calculation                                          |
+| Field                   | Value                                                        |
+| ----------------------- | ------------------------------------------------------------ |
+| Code                    | HEF1                                                         |
+| Description             | Maintain weatherproof traditional farm or forestry buildings |
+| Semantic version        | 1.1.0                                                        |
+| Enabled                 | Yes                                                          |
+| Returned by Parcels API | Yes                                                          |
+| Unit of measurement     | sqm                                                          |
+| Duration (years)        | 3                                                            |
+| Start date              | 2026-10-18                                                   |
+| Display order           | 0                                                            |
+| Group ID                | —                                                            |
+| Availability            | —                                                            |
+| Payment                 | £5 per sqm                                                   |
+| Payment method          | default-calculation                                          |
 
 See the [configuration reference](./configuration-reference.md) for what each field means.
 
@@ -270,21 +270,21 @@ See the [configuration reference](./configuration-reference.md) for what each fi
 
 ### Configuration
 
-| Field               | Value                                                        |
-| ------------------- | ------------------------------------------------------------ |
-| Code                | HEF1                                                         |
-| Description         | Maintain weatherproof traditional farm or forestry buildings |
-| Semantic version    | 1.0.0                                                        |
-| Enabled             | Yes                                                          |
-| Listed for parcels  | Yes                                                          |
-| Unit of measurement | sqm                                                          |
-| Duration (years)    | 3                                                            |
-| Start date          | 2026-10-18                                                   |
-| Display order       | 0                                                            |
-| Group ID            | —                                                            |
-| Availability        | —                                                            |
-| Payment             | £5 per sqm                                                   |
-| Payment method      | default-calculation                                          |
+| Field                   | Value                                                        |
+| ----------------------- | ------------------------------------------------------------ |
+| Code                    | HEF1                                                         |
+| Description             | Maintain weatherproof traditional farm or forestry buildings |
+| Semantic version        | 1.0.0                                                        |
+| Enabled                 | Yes                                                          |
+| Returned by Parcels API | Yes                                                          |
+| Unit of measurement     | sqm                                                          |
+| Duration (years)        | 3                                                            |
+| Start date              | 2026-10-18                                                   |
+| Display order           | 0                                                            |
+| Group ID                | —                                                            |
+| Availability            | —                                                            |
+| Payment                 | £5 per sqm                                                   |
+| Payment method          | default-calculation                                          |
 
 See the [configuration reference](./configuration-reference.md) for what each field means.
 

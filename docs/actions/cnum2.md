@@ -8,21 +8,21 @@ Configured in `configurations/land-grants/actions_config/CNUM2/`. 4 version(s) d
 
 ### Configuration
 
-| Field               | Value                         |
-| ------------------- | ----------------------------- |
-| Code                | CNUM2                         |
-| Description         | Legumes on improved grassland |
-| Semantic version    | 1.2.0                         |
-| Enabled             | Yes                           |
-| Listed for parcels  | No                            |
-| Unit of measurement | ha                            |
-| Duration (years)    | 3                             |
-| Start date          | 2026-10-18                    |
-| Display order       | 0                             |
-| Group ID            | —                             |
-| Availability        | partial                       |
-| Payment             | £102 per ha                   |
-| Payment method      | default-calculation           |
+| Field                   | Value                         |
+| ----------------------- | ----------------------------- |
+| Code                    | CNUM2                         |
+| Description             | Legumes on improved grassland |
+| Semantic version        | 1.2.0                         |
+| Enabled                 | Yes                           |
+| Returned by Parcels API | No                            |
+| Unit of measurement     | ha                            |
+| Duration (years)        | 3                             |
+| Start date              | 2026-10-18                    |
+| Display order           | 0                             |
+| Group ID                | —                             |
+| Availability            | partial                       |
+| Payment                 | £102 per ha                   |
+| Payment method          | default-calculation           |
 
 See the [configuration reference](./configuration-reference.md) for what each field means.
 
@@ -187,21 +187,21 @@ Overall result: **passed**.
 
 ### Configuration
 
-| Field               | Value                         |
-| ------------------- | ----------------------------- |
-| Code                | CNUM2                         |
-| Description         | Legumes on improved grassland |
-| Semantic version    | 1.1.0                         |
-| Enabled             | Yes                           |
-| Listed for parcels  | Yes                           |
-| Unit of measurement | ha                            |
-| Duration (years)    | 3                             |
-| Start date          | 2026-10-18                    |
-| Display order       | 0                             |
-| Group ID            | —                             |
-| Availability        | partial                       |
-| Payment             | £102 per ha                   |
-| Payment method      | default-calculation           |
+| Field                   | Value                         |
+| ----------------------- | ----------------------------- |
+| Code                    | CNUM2                         |
+| Description             | Legumes on improved grassland |
+| Semantic version        | 1.1.0                         |
+| Enabled                 | Yes                           |
+| Returned by Parcels API | Yes                           |
+| Unit of measurement     | ha                            |
+| Duration (years)        | 3                             |
+| Start date              | 2026-10-18                    |
+| Display order           | 0                             |
+| Group ID                | —                             |
+| Availability            | partial                       |
+| Payment                 | £102 per ha                   |
+| Payment method          | default-calculation           |
 
 See the [configuration reference](./configuration-reference.md) for what each field means.
 
@@ -366,21 +366,21 @@ Overall result: **passed**.
 
 ### Configuration
 
-| Field               | Value                         |
-| ------------------- | ----------------------------- |
-| Code                | CNUM2                         |
-| Description         | Legumes on improved grassland |
-| Semantic version    | 1.0.1                         |
-| Enabled             | Yes                           |
-| Listed for parcels  | Yes                           |
-| Unit of measurement | ha                            |
-| Duration (years)    | 3                             |
-| Start date          | 2026-10-18                    |
-| Display order       | 0                             |
-| Group ID            | —                             |
-| Availability        | partial                       |
-| Payment             | £102 per ha                   |
-| Payment method      | default-calculation           |
+| Field                   | Value                         |
+| ----------------------- | ----------------------------- |
+| Code                    | CNUM2                         |
+| Description             | Legumes on improved grassland |
+| Semantic version        | 1.0.1                         |
+| Enabled                 | Yes                           |
+| Returned by Parcels API | Yes                           |
+| Unit of measurement     | ha                            |
+| Duration (years)        | 3                             |
+| Start date              | 2026-10-18                    |
+| Display order           | 0                             |
+| Group ID                | —                             |
+| Availability            | partial                       |
+| Payment                 | £102 per ha                   |
+| Payment method          | default-calculation           |
 
 See the [configuration reference](./configuration-reference.md) for what each field means.
 
@@ -544,21 +544,21 @@ Overall result: **passed**.
 
 ### Configuration
 
-| Field               | Value                         |
-| ------------------- | ----------------------------- |
-| Code                | CNUM2                         |
-| Description         | Legumes on improved grassland |
-| Semantic version    | 1.0.0                         |
-| Enabled             | Yes                           |
-| Listed for parcels  | Yes                           |
-| Unit of measurement | ha                            |
-| Duration (years)    | 3                             |
-| Start date          | 2026-10-18                    |
-| Display order       | 0                             |
-| Group ID            | —                             |
-| Availability        | —                             |
-| Payment             | £102 per ha                   |
-| Payment method      | default-calculation           |
+| Field                   | Value                         |
+| ----------------------- | ----------------------------- |
+| Code                    | CNUM2                         |
+| Description             | Legumes on improved grassland |
+| Semantic version        | 1.0.0                         |
+| Enabled                 | Yes                           |
+| Returned by Parcels API | Yes                           |
+| Unit of measurement     | ha                            |
+| Duration (years)        | 3                             |
+| Start date              | 2026-10-18                    |
+| Display order           | 0                             |
+| Group ID                | —                             |
+| Availability            | —                             |
+| Payment                 | £102 per ha                   |
+| Payment method          | default-calculation           |
 
 See the [configuration reference](./configuration-reference.md) for what each field means.
 

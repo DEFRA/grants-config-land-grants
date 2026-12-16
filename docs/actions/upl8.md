@@ -6,21 +6,21 @@ Configured in `configurations/land-grants/actions_config/UPL8/`. 3 version(s) do
 
 ### Configuration
 
-| Field               | Value                                                                  |
-| ------------------- | ---------------------------------------------------------------------- |
-| Code                | UPL8                                                                   |
-| Description         | Shepherding livestock on moorland (remove stock for at least 4 months) |
-| Semantic version    | 1.2.0                                                                  |
-| Enabled             | Yes                                                                    |
-| Listed for parcels  | No                                                                     |
-| Unit of measurement | ha                                                                     |
-| Duration (years)    | 1                                                                      |
-| Start date          | 2025-01-01                                                             |
-| Display order       | 5                                                                      |
-| Group ID            | 3                                                                      |
-| Availability        | total                                                                  |
-| Payment             | £74 per ha                                                             |
-| Payment method      | default-calculation                                                    |
+| Field                   | Value                                                                  |
+| ----------------------- | ---------------------------------------------------------------------- |
+| Code                    | UPL8                                                                   |
+| Description             | Shepherding livestock on moorland (remove stock for at least 4 months) |
+| Semantic version        | 1.2.0                                                                  |
+| Enabled                 | Yes                                                                    |
+| Returned by Parcels API | No                                                                     |
+| Unit of measurement     | ha                                                                     |
+| Duration (years)        | 1                                                                      |
+| Start date              | 2025-01-01                                                             |
+| Display order           | 5                                                                      |
+| Group ID                | 3                                                                      |
+| Availability            | total                                                                  |
+| Payment                 | £74 per ha                                                             |
+| Payment method          | default-calculation                                                    |
 
 See the [configuration reference](./configuration-reference.md) for what each field means.
 
@@ -222,21 +222,21 @@ Overall result: **not passed**.
 
 ### Configuration
 
-| Field               | Value                                                                  |
-| ------------------- | ---------------------------------------------------------------------- |
-| Code                | UPL8                                                                   |
-| Description         | Shepherding livestock on moorland (remove stock for at least 4 months) |
-| Semantic version    | 1.1.0                                                                  |
-| Enabled             | Yes                                                                    |
-| Listed for parcels  | Yes                                                                    |
-| Unit of measurement | ha                                                                     |
-| Duration (years)    | 1                                                                      |
-| Start date          | 2025-01-01                                                             |
-| Display order       | 5                                                                      |
-| Group ID            | 3                                                                      |
-| Availability        | total                                                                  |
-| Payment             | £74 per ha                                                             |
-| Payment method      | default-calculation                                                    |
+| Field                   | Value                                                                  |
+| ----------------------- | ---------------------------------------------------------------------- |
+| Code                    | UPL8                                                                   |
+| Description             | Shepherding livestock on moorland (remove stock for at least 4 months) |
+| Semantic version        | 1.1.0                                                                  |
+| Enabled                 | Yes                                                                    |
+| Returned by Parcels API | Yes                                                                    |
+| Unit of measurement     | ha                                                                     |
+| Duration (years)        | 1                                                                      |
+| Start date              | 2025-01-01                                                             |
+| Display order           | 5                                                                      |
+| Group ID                | 3                                                                      |
+| Availability            | total                                                                  |
+| Payment                 | £74 per ha                                                             |
+| Payment method          | default-calculation                                                    |
 
 See the [configuration reference](./configuration-reference.md) for what each field means.
 
@@ -438,21 +438,21 @@ Overall result: **not passed**.
 
 ### Configuration
 
-| Field               | Value                                                                  |
-| ------------------- | ---------------------------------------------------------------------- |
-| Code                | UPL8                                                                   |
-| Description         | Shepherding livestock on moorland (remove stock for at least 4 months) |
-| Semantic version    | 1.0.0                                                                  |
-| Enabled             | Yes                                                                    |
-| Listed for parcels  | Yes                                                                    |
-| Unit of measurement | ha                                                                     |
-| Duration (years)    | 1                                                                      |
-| Start date          | 2025-01-01                                                             |
-| Display order       | 5                                                                      |
-| Group ID            | 3                                                                      |
-| Availability        | —                                                                      |
-| Payment             | £74 per ha                                                             |
-| Payment method      | default-calculation                                                    |
+| Field                   | Value                                                                  |
+| ----------------------- | ---------------------------------------------------------------------- |
+| Code                    | UPL8                                                                   |
+| Description             | Shepherding livestock on moorland (remove stock for at least 4 months) |
+| Semantic version        | 1.0.0                                                                  |
+| Enabled                 | Yes                                                                    |
+| Returned by Parcels API | Yes                                                                    |
+| Unit of measurement     | ha                                                                     |
+| Duration (years)        | 1                                                                      |
+| Start date              | 2025-01-01                                                             |
+| Display order           | 5                                                                      |
+| Group ID                | 3                                                                      |
+| Availability            | —                                                                      |
+| Payment                 | £74 per ha                                                             |
+| Payment method          | default-calculation                                                    |
 
 See the [configuration reference](./configuration-reference.md) for what each field means.
 

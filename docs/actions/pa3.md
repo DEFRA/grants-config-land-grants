@@ -6,21 +6,21 @@ Configured in `configurations/land-grants/actions_config/PA3/`. 3 version(s) doc
 
 ### Configuration
 
-| Field               | Value                    |
-| ------------------- | ------------------------ |
-| Code                | PA3                      |
-| Description         | Woodland management plan |
-| Semantic version    | 1.2.0                    |
-| Enabled             | Yes                      |
-| Listed for parcels  | No                       |
-| Unit of measurement | ha                       |
-| Duration (years)    | 3                        |
-| Start date          | 2025-01-01               |
-| Display order       | 0                        |
-| Group ID            | —                        |
-| Availability        | —                        |
-| Payment             | Tiered                   |
-| Payment method      | wmp-calculation          |
+| Field                   | Value                    |
+| ----------------------- | ------------------------ |
+| Code                    | PA3                      |
+| Description             | Woodland management plan |
+| Semantic version        | 1.2.0                    |
+| Enabled                 | Yes                      |
+| Returned by Parcels API | No                       |
+| Unit of measurement     | ha                       |
+| Duration (years)        | 3                        |
+| Start date              | 2025-01-01               |
+| Display order           | 0                        |
+| Group ID                | —                        |
+| Availability            | —                        |
+| Payment                 | Tiered                   |
+| Payment method          | wmp-calculation          |
 
 **Payment tiers**
 
@@ -165,21 +165,21 @@ Overall result: **not passed**.
 
 ### Configuration
 
-| Field               | Value                    |
-| ------------------- | ------------------------ |
-| Code                | PA3                      |
-| Description         | Woodland management plan |
-| Semantic version    | 1.1.0                    |
-| Enabled             | Yes                      |
-| Listed for parcels  | No                       |
-| Unit of measurement | ha                       |
-| Duration (years)    | 3                        |
-| Start date          | 2025-01-01               |
-| Display order       | 0                        |
-| Group ID            | —                        |
-| Availability        | —                        |
-| Payment             | Tiered                   |
-| Payment method      | wmp-calculation          |
+| Field                   | Value                    |
+| ----------------------- | ------------------------ |
+| Code                    | PA3                      |
+| Description             | Woodland management plan |
+| Semantic version        | 1.1.0                    |
+| Enabled                 | Yes                      |
+| Returned by Parcels API | No                       |
+| Unit of measurement     | ha                       |
+| Duration (years)        | 3                        |
+| Start date              | 2025-01-01               |
+| Display order           | 0                        |
+| Group ID                | —                        |
+| Availability            | —                        |
+| Payment                 | Tiered                   |
+| Payment method          | wmp-calculation          |
 
 **Payment tiers**
 
@@ -324,21 +324,21 @@ Overall result: **not passed**.
 
 ### Configuration
 
-| Field               | Value                    |
-| ------------------- | ------------------------ |
-| Code                | PA3                      |
-| Description         | Woodland management plan |
-| Semantic version    | 1.0.0                    |
-| Enabled             | No                       |
-| Listed for parcels  | No                       |
-| Unit of measurement | ha                       |
-| Duration (years)    | 10                       |
-| Start date          | 2025-01-01               |
-| Display order       | 0                        |
-| Group ID            | —                        |
-| Availability        | —                        |
-| Payment             | Tiered                   |
-| Payment method      | wmp-calculation          |
+| Field                   | Value                    |
+| ----------------------- | ------------------------ |
+| Code                    | PA3                      |
+| Description             | Woodland management plan |
+| Semantic version        | 1.0.0                    |
+| Enabled                 | No                       |
+| Returned by Parcels API | No                       |
+| Unit of measurement     | ha                       |
+| Duration (years)        | 10                       |
+| Start date              | 2025-01-01               |
+| Display order           | 0                        |
+| Group ID                | —                        |
+| Availability            | —                        |
+| Payment                 | Tiered                   |
+| Payment method          | wmp-calculation          |
 
 **Payment tiers**
 
