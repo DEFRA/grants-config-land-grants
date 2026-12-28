@@ -141,7 +141,7 @@ jobs:
 
       - name: Create Release PR or GitHub Release
         id: changesets
-        uses: changesets/action@v2.1.2
+        uses: changesets/action@v2.2.0
         with:
           publish-script: npm run github:release
           commit-message: ${{ env.RELEASE_MSG }}
@@ -163,7 +163,7 @@ jobs:
             }})
 
       - name: SonarCloud Scan
-        uses: SonarSource/sonarqube-scan-action@v8.5.1
+        uses: SonarSource/sonarqube-scan-action@v9.0.0
         continue-on-error: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
