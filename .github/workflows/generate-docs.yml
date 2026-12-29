@@ -125,7 +125,7 @@ jobs:
             })
 
             // PRs opened with GITHUB_TOKEN trigger no workflows, so the required checks never run
-            for (const name of ['validate-changeset-check', 'Run Pull Request Checks']) {
+            for (const name of ['PR Check / Check Pull Request Complete', 'Changeset Check / validate-changeset-check']) {
               await github.rest.checks.create({
                 owner,
                 repo,
