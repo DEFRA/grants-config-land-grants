@@ -15,6 +15,7 @@ The tests here check the config, not `land-grants-api`. Rule behaviour, payment 
 | `actionConfigSchema.spec.js`                  | Every action config file matches the shared schema in `@defra/land-grants-rules-schemas` |
 | `paymentRates.spec.js`                        | `payment` and `paymentMethod.config` agree within each config                            |
 | `latestVersion.spec.js`                       | Versions are ordered by semantic version when picking the latest config                  |
+| `actionDocs.spec.js`                          | `npm run docs:generate` documents every version of every action                          |
 | per-rule specs (`minMaxParcelSize` and so on) | Each rule's configured values make sense, for every action that uses the rule            |
 
 `npm run test:smoke` runs `test/specs/` against a real `land-grants-api` in Docker Compose. It holds one test, `actionConfigIngest.spec.js`, which runs once for the latest version of every action config. For each one it:
@@ -87,7 +88,7 @@ test/
 ├── setup/
 │   ├── env.js                         # shared constants (URLs, credentials, bucket, queue)
 │   ├── api-client.js                  # supertest wrapper and AES-GCM bearer
-│   ├── parcels.js                     # DEFAULT_PARCEL, plus curated parcels used by the docs generator
+│   ├── parcels.js                     # DEFAULT_PARCEL, used by the ingest test
 │   ├── publish-actions-eligibility.js # run by test:configs before the specs
 │   ├── publish-config.js              # S3 PutObject, SQS SendMessage, wait
 │   ├── utils.js                       # finds config files and the latest version of each action
