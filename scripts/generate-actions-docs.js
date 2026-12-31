@@ -5,14 +5,8 @@
 //   - the GOV.UK guidance link
 //   - how to configure it (a field table + the raw JSON, plus a link to the
 //     shared configuration reference)
-//   - a *live* example of what the API produces for that version: the payment
-//     calculation and the per-rule explanations / caveats returned by
-//     /api/v2/application/validate.
 //
-// The live examples require a running land-grants-api (localhost:3001). This is
-// normally driven by scripts/generate-docs.sh, which stands up the same
-// docker-compose stack the smoke tests use. For fast local iteration against an
-// already-running API just run `npm run docs:generate`.
+// Everything comes from the config files, so no services need to be running.
 //
 // Output is written to docs/actions/ and is deterministic (no timestamps), so
 // re-running with unchanged config produces no diff.
@@ -20,9 +14,6 @@
 import { readFile, writeFile, mkdir, readdir } from 'node:fs/promises'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { publishConfig } from '../test/setup/publish-config.js'
-import { apiClient } from '../test/setup/api-client.js'
-import { parcelFor } from '../test/setup/parcels.js'
 
 const REPO_ROOT = path.resolve(
   path.dirname(fileURLToPath(import.meta.url)),
@@ -35,8 +26,6 @@ const ACTIONS_DIR = path.join(
   'actions_config'
 )
 const OUT_DIR = path.join(REPO_ROOT, 'docs', 'actions')
-
-const STRICT = process.argv.includes('--strict')
 
 /** Compare two semantic version strings ascending. */
 function compareSemver(a, b) {
@@ -151,138 +140,7 @@ function renderRulesSection(config) {
   return lines.join('\n')
 }
 
-/** Hit the live API and return the raw pieces we want to show, best-effort. */
-async function captureExamples({ code, version }) {
-  const parcel = parcelFor(code)
-  const parcelId = `${parcel.sheetId}-${parcel.parcelId}`
-  const action = { code, quantity: 1, version }
-  const result = {
-    parcel,
-    error: null,
-    payment: null,
-    validate: null,
-    parcels: null
-  }
-
-  try {
-    const parcelsResp = await apiClient.post('/api/v2/parcels', {
-      sbi: '800000099',
-      parcelIds: [parcelId],
-      fields: ['actions']
-    })
-    const found = (parcelsResp.body?.parcels?.[0]?.actions ?? []).find(
-      (a) => a.code === code
-    )
-    if (found) {
-      result.parcels = {
-        code: found.code,
-        guidanceUrl: found.guidanceUrl,
-        availability: found.availability
-      }
-    }
-
-    const paymentResp = await apiClient.post('/api/v2/payments/calculate', {
-      startDate: '2025-09-15',
-      parcel: [{ ...parcel, actions: [action] }]
-    })
-    const item = Object.values(
-      paymentResp.body?.payment?.parcelItems ?? {}
-    ).find((i) => i.code === code && i.version === version)
-    if (item) {
-      result.payment = {
-        code: item.code,
-        version: item.version,
-        annualPaymentPence: item.annualPaymentPence
-      }
-    }
-
-    const validateResp = await apiClient.post('/api/v2/application/validate', {
-      applicationId: `docs-gen-${code}-${version}`,
-      requester: 'docs-generator',
-      applicantCrn: '9000000099',
-      sbi: '800000099',
-      landActions: [{ ...parcel, actions: [action] }]
-    })
-    const matched = (validateResp.body?.actions ?? []).find(
-      (a) => a.actionCode === code && a.version === version
-    )
-    if (matched) result.validate = matched
-  } catch (err) {
-    result.error = err.message
-  }
-  return result
-}
-
-function jsonBlock(value) {
-  return ['```json', JSON.stringify(value, null, 2), '```'].join('\n')
-}
-
-function renderExampleSection(captured, version) {
-  if (captured.error) {
-    return `> ⚠️ Example output unavailable for ${version}: ${captured.error}`
-  }
-  const parts = []
-
-  parts.push(
-    `The parcel \`${captured.parcel.sheetId}-${captured.parcel.parcelId}\` was used to capture the responses below.`
-  )
-
-  if (captured.payment) {
-    const pounds = (captured.payment.annualPaymentPence / 100).toFixed(2)
-    parts.push('')
-    parts.push('**Payment** — `POST /api/v2/payments/calculate`')
-    parts.push('')
-    parts.push(
-      `Annual payment: **£${pounds}** (${captured.payment.annualPaymentPence} pence) for 1 unit.`
-    )
-    parts.push('')
-    parts.push(jsonBlock(captured.payment))
-  } else {
-    parts.push('')
-    parts.push('_No payment example was returned for this parcel._')
-  }
-
-  if (captured.validate) {
-    const v = captured.validate
-    parts.push('')
-    parts.push(
-      '**Eligibility & explanations** — `POST /api/v2/application/validate`'
-    )
-    parts.push('')
-    parts.push(`Overall result: **${v.hasPassed ? 'passed' : 'not passed'}**.`)
-
-    for (const rule of v.rules ?? []) {
-      parts.push('')
-      parts.push(`- \`${rule.name}\` — ${rule.passed ? 'passed' : 'failed'}`)
-      if (rule.reason) parts.push(`  - Reason: ${rule.reason}`)
-      for (const ex of rule.explanations ?? []) {
-        const lines = (ex.lines ?? []).join(' ')
-        parts.push(`  - ${ex.title}: ${lines}`)
-      }
-      if (rule.caveat) {
-        parts.push(
-          `  - Caveat: ${rule.caveat.description} (\`${rule.caveat.code}\`)`
-        )
-      }
-    }
-
-    parts.push('')
-    parts.push(
-      '<details><summary>Full <code>application/validate</code> action result</summary>'
-    )
-    parts.push('')
-    parts.push(jsonBlock(v))
-    parts.push('')
-    parts.push('</details>')
-  } else {
-    parts.push('')
-    parts.push('_No validation example was returned for this parcel._')
-  }
-
-  return parts.join('\n')
-}
-
-function renderVersionSection({ version, raw, config }, captured) {
+function renderVersionSection({ version, raw, config }) {
   const parts = [`## Version ${version}`, '']
   parts.push('### Configuration', '')
   parts.push(renderConfigTable(config))
@@ -296,15 +154,12 @@ function renderVersionSection({ version, raw, config }, captured) {
   parts.push('', '### Eligibility rules', '')
   parts.push(renderRulesSection(config))
 
-  parts.push('', '### Example output', '')
-  parts.push(renderExampleSection(captured, version))
-
   parts.push('', '<details><summary>Raw config JSON</summary>', '')
   parts.push('```json', raw, '```', '', '</details>')
   return parts.join('\n')
 }
 
-function renderActionPage(action, capturesByVersion) {
+function renderActionPage(action) {
   const latest = action.versions[action.versions.length - 1].config
   const parts = [`# ${action.code} — ${latest.description}`, '']
   if (latest.guidanceUrl) {
@@ -317,7 +172,7 @@ function renderActionPage(action, capturesByVersion) {
 
   const descending = [...action.versions].reverse()
   for (const v of descending) {
-    parts.push(renderVersionSection(v, capturesByVersion.get(v.version)))
+    parts.push(renderVersionSection(v))
     parts.push('')
   }
   return parts.join('\n').trimEnd() + '\n'
@@ -415,45 +270,11 @@ resolved as \`\${rule.type ?? rule.name}-\${version}\`, so a generic executor (e
 | \`config.layerName\` | Spatial layer to test against (e.g. \`moorland\`, \`sssi\`). |
 | \`config.tolerancePercent\` / \`minimumIntersectionPercent\` / \`maximumIntersectionPercent\` | Intersection thresholds. |
 | \`config.caveatDescription\` | Text attached as a caveat when a manual check / consent is required. |
-
-The **explanations and caveat messages** shown on each action page are captured
-live from \`POST /api/v2/application/validate\`; they are produced by the rules
-engine at runtime, not stored in the config.
-
-## Extending the examples
-
-Live examples currently exercise the happy path using a curated seeded parcel
-per action (\`test/setup/parcels.js\`). To document a rule *failing* (its error
-explanation), add a parcel that trips that rule to the capture step in
-\`scripts/generate-actions-docs.js\`.
 `
 }
 
 async function main() {
   const actions = await discoverActions()
-
-  // Publish every version (ascending) so all are ingested and retrievable by
-  // version pin, then capture per-version output.
-  const capturesByAction = new Map()
-  for (const action of actions) {
-    const capturesByVersion = new Map()
-    for (const { version } of action.versions) {
-      try {
-        await publishConfig({ code: action.code, semanticVersion: version })
-      } catch (err) {
-        capturesByVersion.set(version, {
-          parcel: parcelFor(action.code),
-          error: `failed to publish config: ${err.message}`
-        })
-        if (STRICT) throw err
-        continue
-      }
-      const captured = await captureExamples({ code: action.code, version })
-      if (STRICT && captured.error) throw new Error(captured.error)
-      capturesByVersion.set(version, captured)
-    }
-    capturesByAction.set(action.code, capturesByVersion)
-  }
 
   await mkdir(OUT_DIR, { recursive: true })
   await writeFile(path.join(OUT_DIR, 'README.md'), renderIndex(actions))
@@ -462,7 +283,7 @@ async function main() {
     renderConfigurationReference()
   )
   for (const action of actions) {
-    const md = renderActionPage(action, capturesByAction.get(action.code))
+    const md = renderActionPage(action)
     await writeFile(path.join(OUT_DIR, `${action.code.toLowerCase()}.md`), md)
   }
 

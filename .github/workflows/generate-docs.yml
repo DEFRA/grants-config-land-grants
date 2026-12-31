@@ -47,7 +47,7 @@ jobs:
         run: npm ci
 
       - name: Generate docs
-        run: CI=true npm run docs:smoke
+        run: npm run docs:generate
 
       - name: Stage docs changes
         id: docs
