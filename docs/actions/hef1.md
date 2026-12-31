@@ -34,10 +34,6 @@ See the [configuration reference](./configuration-reference.md) for what each fi
 | `building-check-required<br>(`manual-check-required`)` | Check that buildings on the land meet the action criteria             | —                                                       | A manual building check is required     |
 | `applied-for-total-or-partial-available-area`          | Has the total or partial available area been applied for?             | —                                                       | —                                       |
 
-### Example output
-
-> ⚠️ Example output unavailable for 1.3.0: failed to publish config: Timed out waiting for actions_config row code=HEF1 version=1.3.0
-
 <details><summary>Raw config JSON</summary>
 
 ```json
@@ -124,10 +120,6 @@ See the [configuration reference](./configuration-reference.md) for what each fi
 | `building-check-required<br>(`manual-check-required`)` | Check that buildings on the land meet the action criteria             | —                                                       | A manual building check is required     |
 | `applied-for-total-or-partial-available-area`          | Has the total or partial available area been applied for?             | —                                                       | —                                       |
 
-### Example output
-
-> ⚠️ Example output unavailable for 1.2.0: failed to publish config: Timed out waiting for actions_config row code=HEF1 version=1.2.0
-
 <details><summary>Raw config JSON</summary>
 
 ```json
@@ -213,10 +205,6 @@ See the [configuration reference](./configuration-reference.md) for what each fi
 | `hefer-consent-required`                               | Does the site require a Historic Environment Farm Environment Record? | `layerName`: historic_features<br>`tolerancePercent`: 0 | A hefer is needed from Historic England |
 | `building-check-required<br>(`manual-check-required`)` | Check that buildings on the land meet the action criteria             | —                                                       | A manual building check is required     |
 
-### Example output
-
-> ⚠️ Example output unavailable for 1.1.0: failed to publish config: Timed out waiting for actions_config row code=HEF1 version=1.1.0
-
 <details><summary>Raw config JSON</summary>
 
 ```json
@@ -293,10 +281,6 @@ See the [configuration reference](./configuration-reference.md) for what each fi
 | Rule                     | Description                                                           | Configuration                                           | Caveat message                          |
 | ------------------------ | --------------------------------------------------------------------- | ------------------------------------------------------- | --------------------------------------- |
 | `hefer-consent-required` | Does the site require a Historic Environment Farm Environment Record? | `layerName`: historic_features<br>`tolerancePercent`: 0 | A hefer is needed from Historic England |
-
-### Example output
-
-> ⚠️ Example output unavailable for 1.0.0: failed to publish config: Timed out waiting for actions_config row code=HEF1 version=1.0.0
 
 <details><summary>Raw config JSON</summary>
 

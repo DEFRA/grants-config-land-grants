@@ -35,10 +35,6 @@ See the [configuration reference](./configuration-reference.md) for what each fi
 | `sssi-consent-required<br>(`boundary-intersection-consent-required`)`  | Does the parcel boundary intersect a site of special scientific interest? | `caveatCode`: ne-consent-required<br>`layerName`: sssi<br>`toleranceMeters`: 0                 | A consent is required from Natural England |
 | `hefer-consent-required<br>(`boundary-intersection-consent-required`)` | Does the parcel boundary intersect a historic or archaeological feature?  | `caveatCode`: hefer-consent-required<br>`layerName`: historic_features<br>`toleranceMeters`: 0 | A HEFER is needed from Historic England    |
 
-### Example output
-
-> ⚠️ Example output unavailable for 1.0.0: failed to publish config: Timed out waiting for actions_config row code=CHRW2_26 version=1.0.0
-
 <details><summary>Raw config JSON</summary>
 
 ```json

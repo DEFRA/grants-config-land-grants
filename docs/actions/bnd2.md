@@ -35,10 +35,6 @@ See the [configuration reference](./configuration-reference.md) for what each fi
 | `hefer-consent-required` | Does the parcel boundary intersect a historic or archaeological feature?       | `layerName`: historic_features<br>`tolerancePercent`: 0 | A hefer is needed from Historic England    |
 | `sssi-consent-required`  | Does the parcel boundary intersect a Site of Special Scientific Interest?      | `layerName`: sssi<br>`tolerancePercent`: 1              | A consent is required from Natural England |
 
-### Example output
-
-> ⚠️ Example output unavailable for 1.1.0: failed to publish config: Timed out waiting for actions_config row code=BND2 version=1.1.0
-
 <details><summary>Raw config JSON</summary>
 
 ```json
@@ -135,10 +131,6 @@ See the [configuration reference](./configuration-reference.md) for what each fi
 | `minimum-length`         | Is the applied-for length at least 20 m and no more than the available length? | `minimumLengthM`: 20                                    | —                                          |
 | `hefer-consent-required` | Does the parcel boundary intersect a historic or archaeological feature?       | `layerName`: historic_features<br>`tolerancePercent`: 0 | A hefer is needed from Historic England    |
 | `sssi-consent-required`  | Does the parcel boundary intersect a Site of Special Scientific Interest?      | `layerName`: sssi<br>`tolerancePercent`: 1              | A consent is required from Natural England |
-
-### Example output
-
-> ⚠️ Example output unavailable for 1.0.0: failed to publish config: Timed out waiting for actions_config row code=BND2 version=1.0.0
 
 <details><summary>Raw config JSON</summary>
 

@@ -63,14 +63,3 @@ resolved as `${rule.type ?? rule.name}-${version}`, so a generic executor (e.g.
 | `config.layerName`                                                                      | Spatial layer to test against (e.g. `moorland`, `sssi`).             |
 | `config.tolerancePercent` / `minimumIntersectionPercent` / `maximumIntersectionPercent` | Intersection thresholds.                                             |
 | `config.caveatDescription`                                                              | Text attached as a caveat when a manual check / consent is required. |
-
-The **explanations and caveat messages** shown on each action page are captured
-live from `POST /api/v2/application/validate`; they are produced by the rules
-engine at runtime, not stored in the config.
-
-## Extending the examples
-
-Live examples currently exercise the happy path using a curated seeded parcel
-per action (`test/setup/parcels.js`). To document a rule _failing_ (its error
-explanation), add a parcel that trips that rule to the capture step in
-`scripts/generate-actions-docs.js`.
