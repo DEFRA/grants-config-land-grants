@@ -37,10 +37,6 @@ See the [configuration reference](./configuration-reference.md) for what each fi
 | `parcel-intersection-does-not-exceed-maximum-for-data-layer` | The parcel should not be on the moorland                              | `layerName`: moorland<br>`maximumIntersectionPercent`: 0<br>`tolerancePercent`: 10             | —                                          |
 | `applied-for-total-or-partial-available-area`                | Has the total or partial available area been applied for?             | —                                                                                              | —                                          |
 
-### Example output
-
-> ⚠️ Example output unavailable for 1.1.0: failed to publish config: Timed out waiting for actions_config row code=GRH12 version=1.1.0
-
 <details><summary>Raw config JSON</summary>
 
 ```json
@@ -154,10 +150,6 @@ See the [configuration reference](./configuration-reference.md) for what each fi
 | `hefer-consent-required`                                     | Does the site require a Historic Environment Farm Environment Record? | `layerName`: historic_features<br>`tolerancePercent`: 0                            | A hefer is needed from Historic England    |
 | `parcel-intersection-does-not-exceed-maximum-for-data-layer` | The parcel should not be on the moorland                              | `layerName`: moorland<br>`maximumIntersectionPercent`: 0<br>`tolerancePercent`: 10 | —                                          |
 | `applied-for-total-or-partial-available-area`                | Has the total or partial available area been applied for?             | —                                                                                  | —                                          |
-
-### Example output
-
-> ⚠️ Example output unavailable for 1.0.0: failed to publish config: Timed out waiting for actions_config row code=GRH12 version=1.0.0
 
 <details><summary>Raw config JSON</summary>
 

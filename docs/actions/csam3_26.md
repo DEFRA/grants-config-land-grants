@@ -33,10 +33,6 @@ See the [configuration reference](./configuration-reference.md) for what each fi
 | `applied-for-total-or-partial-available-area`                | Has the total or partial available area been applied for? | —                                                                                  | —              |
 | `parcel-intersection-does-not-exceed-maximum-for-data-layer` | The parcel should not be on the moorland                  | `layerName`: moorland<br>`maximumIntersectionPercent`: 0<br>`tolerancePercent`: 10 | —              |
 
-### Example output
-
-> ⚠️ Example output unavailable for 1.0.0: failed to publish config: Timed out waiting for actions_config row code=CSAM3_26 version=1.0.0
-
 <details><summary>Raw config JSON</summary>
 
 ```json

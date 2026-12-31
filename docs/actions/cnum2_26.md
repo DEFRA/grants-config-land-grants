@@ -34,10 +34,6 @@ See the [configuration reference](./configuration-reference.md) for what each fi
 | `applied-for-total-or-partial-available-area`                | Has the total or partial available area been applied for? | —                                                                                  | —                                          |
 | `sssi-consent-required`                                      | Is the site of special scientific interest?               | `layerName`: sssi<br>`tolerancePercent`: 1                                         | A consent is required from Natural England |
 
-### Example output
-
-> ⚠️ Example output unavailable for 1.0.0: failed to publish config: Timed out waiting for actions_config row code=CNUM2_26 version=1.0.0
-
 <details><summary>Raw config JSON</summary>
 
 ```json

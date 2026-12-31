@@ -39,68 +39,6 @@ See the [configuration reference](./configuration-reference.md) for what each fi
 | `parcel-has-minimum-eligibility-for-woodland-management-plan` | Is the parcel eligible for the woodland management plan action?              | `minimumSize`: 0.5<br>`minOldWoodlandHa`: 0.5 | —              |
 | `total-area-not-exceed-land-parcels-woodland-management-plan` | Is the total woodland area less than or equal to the total land parcel area? | —                                             | —              |
 
-### Example output
-
-The parcel `SD5649-9215` was used to capture the responses below.
-
-_No payment example was returned for this parcel._
-
-**Eligibility & explanations** — `POST /api/v2/application/validate`
-
-Overall result: **not passed**.
-
-- `parcel-has-minimum-eligibility-for-woodland-management-plan` — failed
-  - Reason: No woodland area over 10 years old has been provided
-  - Woodland minimum eligibility: The minimum required total woodland area is (0.5 ha), the holding has (0 ha)
-
-- `total-area-not-exceed-land-parcels-woodland-management-plan` — passed
-  - Reason: The total woodland area (0 ha) does not exceed the total land parcel area (0 ha)
-  - Woodland total area: The total land parcel area is (0 ha), the total woodland area (young + old) is (0 ha)
-
-<details><summary>Full <code>application/validate</code> action result</summary>
-
-```json
-{
-  "actionCode": "PA3",
-  "sheetId": "SD5649",
-  "parcelId": "9215",
-  "hasPassed": false,
-  "rules": [
-    {
-      "name": "parcel-has-minimum-eligibility-for-woodland-management-plan",
-      "passed": false,
-      "reason": "No woodland area over 10 years old has been provided",
-      "description": "Is the parcel eligible for the woodland management plan action?",
-      "explanations": [
-        {
-          "title": "Woodland minimum eligibility",
-          "lines": [
-            "The minimum required total woodland area is (0.5 ha), the holding has (0 ha)"
-          ]
-        }
-      ]
-    },
-    {
-      "name": "total-area-not-exceed-land-parcels-woodland-management-plan",
-      "passed": true,
-      "reason": "The total woodland area (0 ha) does not exceed the total land parcel area (0 ha)",
-      "description": "Is the total woodland area less than or equal to the total land parcel area?",
-      "explanations": [
-        {
-          "title": "Woodland total area",
-          "lines": [
-            "The total land parcel area is (0 ha), the total woodland area (young + old) is (0 ha)"
-          ]
-        }
-      ]
-    }
-  ],
-  "version": "1.2.0"
-}
-```
-
-</details>
-
 <details><summary>Raw config JSON</summary>
 
 ```json
@@ -198,68 +136,6 @@ See the [configuration reference](./configuration-reference.md) for what each fi
 | `parcel-has-minimum-eligibility-for-woodland-management-plan` | Is the parcel eligible for the woodland management plan action?              | `minimumSize`: 0.5<br>`minOldWoodlandHa`: 0.4 | —              |
 | `total-area-not-exceed-land-parcels-woodland-management-plan` | Is the total woodland area less than or equal to the total land parcel area? | —                                             | —              |
 
-### Example output
-
-The parcel `SD5649-9215` was used to capture the responses below.
-
-_No payment example was returned for this parcel._
-
-**Eligibility & explanations** — `POST /api/v2/application/validate`
-
-Overall result: **not passed**.
-
-- `parcel-has-minimum-eligibility-for-woodland-management-plan` — failed
-  - Reason: No woodland area over 10 years old has been provided
-  - Woodland minimum eligibility: The minimum required total woodland area is (0.5 ha), the holding has (0 ha)
-
-- `total-area-not-exceed-land-parcels-woodland-management-plan` — passed
-  - Reason: The total woodland area (0 ha) does not exceed the total land parcel area (0 ha)
-  - Woodland total area: The total land parcel area is (0 ha), the total woodland area (young + old) is (0 ha)
-
-<details><summary>Full <code>application/validate</code> action result</summary>
-
-```json
-{
-  "actionCode": "PA3",
-  "sheetId": "SD5649",
-  "parcelId": "9215",
-  "hasPassed": false,
-  "rules": [
-    {
-      "name": "parcel-has-minimum-eligibility-for-woodland-management-plan",
-      "passed": false,
-      "reason": "No woodland area over 10 years old has been provided",
-      "description": "Is the parcel eligible for the woodland management plan action?",
-      "explanations": [
-        {
-          "title": "Woodland minimum eligibility",
-          "lines": [
-            "The minimum required total woodland area is (0.5 ha), the holding has (0 ha)"
-          ]
-        }
-      ]
-    },
-    {
-      "name": "total-area-not-exceed-land-parcels-woodland-management-plan",
-      "passed": true,
-      "reason": "The total woodland area (0 ha) does not exceed the total land parcel area (0 ha)",
-      "description": "Is the total woodland area less than or equal to the total land parcel area?",
-      "explanations": [
-        {
-          "title": "Woodland total area",
-          "lines": [
-            "The total land parcel area is (0 ha), the total woodland area (young + old) is (0 ha)"
-          ]
-        }
-      ]
-    }
-  ],
-  "version": "1.1.0"
-}
-```
-
-</details>
-
 <details><summary>Raw config JSON</summary>
 
 ```json
@@ -356,68 +232,6 @@ See the [configuration reference](./configuration-reference.md) for what each fi
 | ------------------------------------------------------------- | ---------------------------------------------------------------------------- | --------------------------------------------- | -------------- |
 | `parcel-has-minimum-eligibility-for-woodland-management-plan` | Is the parcel eligible for the woodland management plan action?              | `minimumSize`: 0.5<br>`minOldWoodlandHa`: 0.4 | —              |
 | `total-area-not-exceed-land-parcels-woodland-management-plan` | Is the total woodland area less than or equal to the total land parcel area? | —                                             | —              |
-
-### Example output
-
-The parcel `SD5649-9215` was used to capture the responses below.
-
-_No payment example was returned for this parcel._
-
-**Eligibility & explanations** — `POST /api/v2/application/validate`
-
-Overall result: **not passed**.
-
-- `parcel-has-minimum-eligibility-for-woodland-management-plan` — failed
-  - Reason: No woodland area over 10 years old has been provided
-  - Woodland minimum eligibility: The minimum required total woodland area is (0.5 ha), the holding has (0 ha)
-
-- `total-area-not-exceed-land-parcels-woodland-management-plan` — passed
-  - Reason: The total woodland area (0 ha) does not exceed the total land parcel area (0 ha)
-  - Woodland total area: The total land parcel area is (0 ha), the total woodland area (young + old) is (0 ha)
-
-<details><summary>Full <code>application/validate</code> action result</summary>
-
-```json
-{
-  "actionCode": "PA3",
-  "sheetId": "SD5649",
-  "parcelId": "9215",
-  "hasPassed": false,
-  "rules": [
-    {
-      "name": "parcel-has-minimum-eligibility-for-woodland-management-plan",
-      "passed": false,
-      "reason": "No woodland area over 10 years old has been provided",
-      "description": "Is the parcel eligible for the woodland management plan action?",
-      "explanations": [
-        {
-          "title": "Woodland minimum eligibility",
-          "lines": [
-            "The minimum required total woodland area is (0.5 ha), the holding has (0 ha)"
-          ]
-        }
-      ]
-    },
-    {
-      "name": "total-area-not-exceed-land-parcels-woodland-management-plan",
-      "passed": true,
-      "reason": "The total woodland area (0 ha) does not exceed the total land parcel area (0 ha)",
-      "description": "Is the total woodland area less than or equal to the total land parcel area?",
-      "explanations": [
-        {
-          "title": "Woodland total area",
-          "lines": [
-            "The total land parcel area is (0 ha), the total woodland area (young + old) is (0 ha)"
-          ]
-        }
-      ]
-    }
-  ],
-  "version": "1.0.0"
-}
-```
-
-</details>
 
 <details><summary>Raw config JSON</summary>
 
